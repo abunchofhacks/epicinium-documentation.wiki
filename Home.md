@@ -3,8 +3,8 @@
 Epicinium is a turn-based strategy game with environmental gameplay mechanics.
 
 New to Epicinium?
-We recommend reading the [tutorial page](Tutorial.md)
+We recommend reading the [tutorial page](Tutorial)
 before playing your first game.
 
 Looking for a more in-depth explanation of the game rules?
-Try the [rulebook](Rulebook.md).
+Try the [rulebook](Rulebook).
