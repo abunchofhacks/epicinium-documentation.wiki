@@ -114,19 +114,23 @@ Then, certain tile produce income for each of their powered stacks.
 ## Late growth phase
 
 The growth phase belonging to the late daytime takes place at noon, right after
-a season change. First, the weather changes based on the current season.
-On top of that, a cell's temperature drops by an additional amount called
+a season change. First, the temperature changes based on the current season.
+On top of that, a cell's temperature changes by an additional amount called
 the **global warming factor** for each chaos counter on that cell.
 
 Furthermore, in the autumn each industry tile causes the humidity of its own
 cell and its surrounding cells to drop by 10 percent points.
 This effect does not stack with itself; instead only the largest humidity drop
 per cell actually takes place. This effect does not lower below 29 percent.
-Each powered tile also causes 10 cells to gain a chaos counter, with Industry
-tiles causing 50 cells to gain a counter instead.
+Each powered tile also causes a number of cells to gain a chaos counter;
+Industry tiles cause a much larger number of cells to gain chaos counters.
+If a tile would gain a chaos counter but one or more surrounding tile have
+less chaos, a random such tile will gain the counter instead.
+Forest tiles don't gain chaos counters directly but can gain them indirectly.
 
-Additionally, if the temperature in a cell is 60 degrees or more and the
-humidity in that cell is less than 30, the humidity drops by 1 percent point.
+Additionally, if the temperature in a cell is 60 degrees or more,
+the humidity drops by 10 percent point if it is above 30 percent,
+and by 5 percent point otherwise.
 
 Then, cells gain or lose markers depending on temperature and humidity.
 Snow occurs if the humidity is 50 percent or more and the temperature is
@@ -139,8 +143,8 @@ degrees or more, or if the temperature is -50 degrees or less.
 
 After these seasonal changes, natural tiles can grow or transform.
 Only one effect can take place in each cell.
-In cells where the humidity is 29 percent or less, grass tiles become dirt.
-If the humidity is 19 percent or less, dirt tiles become desert.
+In cells where the humidity is 39 percent or less, grass tiles become dirt.
+If the humidity is 29 percent or less, dirt tiles become desert.
 In spring, grass tiles in cells that have temperatures between 10 and 39
 degrees (inclusive) and a humidity of 50 percent or more,
 have a chance to transform into forest tiles with one unpowered stack,
@@ -157,7 +161,9 @@ two orders, the oldest order is discarded.
 It consist of a sequence of cell positions where each two
 subsequent cells are adjacent and no other two cells are adjacent.
 
-**Guard** orders tell a unit to attack an adjacent cell if it is occupied.
+**Focus** orders tell a unit to attack an adjacent cell if it is occupied,
+which also triggers friendly units in cells adjacent to the target cell
+to attack that unit.
 
 **Bombard** orders tell a unit to use its ability targeting a certain cell.
 
@@ -240,10 +246,14 @@ If the moving unit is dead at the end of this damage step, it fails to move.
 Units that are *bypassing* another unit are not subject to
 attacks of opportunity.
 
-## Executing guard orders
-A unit with a guard order will attack any enemy ground units in the cell
-it is ordered to guard, performing an *active attack* without actually moving.
-Guard orders are continuous and will last until a new order is given.
+## Executing focus orders
+A unit with a focus order will attack any enemy ground units in the cell
+it is ordered to guard, performing a **focussed attack**.
+Any friendly units in cells that are adjacent to the enemy unit will join
+the focussed attack, dealing their damage in a single damage step.
+Only the unit with the focus order is subject to a reactive attack.
+The focussing unit does not move.
+Focus orders are continuous and will last until a new order is given.
 
 ## Executing bombard orders
 A unit with the Bombard ability can bombard any cell within its range.
@@ -275,7 +285,7 @@ the order is postponed.
 ## Executing shape orders
 Machine Gunner units can shape Trenches tiles.
 Only Grass, Dirt, Desert, Stone and Forest tiles can be shaped.
-Shaping a tile also requires the player to spend a certain amount of money.
+Shaping a tile may also require the player to spend a certain amount of money.
 
 If the tile to be transformed is not of a suitable type, the shape order is
 discarded. If the player has insufficient funds, the order is postponed.
