@@ -25,7 +25,7 @@ The amount of steps a unit can take during a single action phase
 is limited by its movement speed.
 If the unit does not completes its move order, it will continue its path on subsequent turns.
 
-If a ground unit moves onto a [snowed](Weather#Snow) tile or on a [Trenches](Tile#Trenches) tile,
+If a ground unit moves onto a [snowed](Weather#snow) tile or on a [Trenches](Tile#trenches) tile,
 it must stop moving.
 If it starts its turn on such a tile, its movement speed is reduced to 1 that turn.
 
@@ -33,7 +33,7 @@ If it starts its turn on such a tile, its movement speed is reduced to 1 that tu
 
 A unit that can attack will automatically perform an *active attack*
 when attempting to move into a space that is occupied by an enemy ground unit.
-Each figure of the attacking unit will fire in a single [attack damage step](Damage#Attack)
+Each figure of the attacking unit will fire in a single [attack damage step](Damage#attack)
 with the enemy unit as the target.
 If the targeted ground unit survives and can attack,
 it will perform a *reactive attack*.

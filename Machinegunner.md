@@ -9,21 +9,21 @@ but its greatest vulnerability is being attacked before it can fire a single sho
 
 ## Move
 
-The Machinegunner unit moves and attacks [as usual](Unit#Move).
+The Machinegunner unit moves and attacks [as usual](Unit#move).
 
 ## Focus
 
-The Machinegunner unit has the [Focus](Unit#Focus) ability.
+The Machinegunner unit has the [Focus](Unit#focus) ability.
 
 ## Trenches
 
 In order to improve their survivability, the Machinegunner unit can dig trenches,
-shaping any [Grass](Tile#Grass), [Dirt](Tile#Dirt), [Desert](Tile#Desert), [Stone](Tile#Stone) or [Forest](Tile#Forest) tile into a [Trenches](Tile#Trenches) tile.
+shaping any [Grass](Tile#grass), [Dirt](Tile#dirt), [Desert](Tile#desert), [Stone](Tile#stone) or [Forest](Tile#forest) tile into a [Trenches](Tile#trenches) tile.
 Non-mechanical ground units standing on a Trenches tile become entrenched.
-If a unit is [attacked](Damage#Attack) while it is entrenched,
+If a unit is [attacked](Damage#attack) while it is entrenched,
 the Trenches tile provides 3 *miss chances*, absorbing up to three shots.
 Note that being entrenched does not offer any protection
-during [indiscriminate damage steps](Damage#Indiscriminate) such as those caused by bombardments or [gas](Gas).
+during [indiscriminate damage steps](Damage#indiscriminate) such as those caused by bombardments or [gas](Gas).
 The unit stops being entrenched when it moves out of the Trenches tile.
 
-Like [snowed](Weather#Snow) tiles, Trenches tiles slow the movement speed of ground units to 1.
+Like [snowed](Weather#snow) tiles, Trenches tiles slow the movement speed of ground units to 1.

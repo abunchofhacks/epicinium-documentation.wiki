@@ -5,14 +5,14 @@ The settler has only 1 hitpoint and cannot attack.
 
 ## Move
 
-The Settler unit can [as usual](Unit#Move) but cannot attack.
+The Settler unit can [as usual](Unit#move) but cannot attack.
 If it would move into an enemy ground unit, it will simply stop moving instead.
 Other units will attack the Settler unit as normal.
 Note that because the Settler only has 1 figure with 1 hitpoint,
-it is extremely susceptible to [attacks of opportunity](Unit#Attack-Of-Opportunity).
+it is extremely susceptible to [attacks of opportunity](Unit#attack-of-opportunity).
 
 ## Settle
 
 For a cost of 4,
-the Settler unit can settle on a [Grass](Tile#Grass), [Dirt](Tile#Dirt), [Desert](Tile#Desert), [Stone](Tile#Stone) or [Forest](Tile#Forest) tile,
+the Settler unit can settle on a [Grass](Tile#grass), [Dirt](Tile#dirt), [Desert](Tile#desert), [Stone](Tile#stone) or [Forest](Tile#forest) tile,
 replacing that tile and itself with a Settlement tile with 1 building.

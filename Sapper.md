@@ -7,17 +7,17 @@ Sappers are very weak in direct combat, but they make up for this with their ext
 
 ## Move
 
-The Sapper unit moves and attacks [as usual](Unit#Move).
+The Sapper unit moves and attacks [as usual](Unit#move).
 
 ## Focus
 
-The Sapper unit has the [Focus](Unit#Focus) ability.
+The Sapper unit has the [Focus](Unit#focus) ability.
 
 ## Bombard
 
 Bombard is a damage ability with minimum range 2 and maximum range 10.
 Each sapper fires 1 shot dealing 3 damage.
-Damage is dealt in an [indiscriminate damage step](Damage#Indiscriminate).
+Damage is dealt in an [indiscriminate damage step](Damage#indiscriminate).
 
 Note that the maximum range of Bombard extends beyond the vision radius of most units.
 If a Sapper unit bombards a tile outside of its owner's vision,

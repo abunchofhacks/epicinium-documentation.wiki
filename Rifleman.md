@@ -10,11 +10,11 @@ when produced at a City tile with 5 power, it will have 5 figures.
 
 ## Move
 
-The Rifleman unit moves and attacks [as usual](Unit#Move).
+The Rifleman unit moves and attacks [as usual](Unit#move).
 
 ## Focus
 
-The Rifleman unit has the [Focus](Unit#Focus) ability.
+The Rifleman unit has the [Focus](Unit#focus) ability.
 
 ## Capture
 

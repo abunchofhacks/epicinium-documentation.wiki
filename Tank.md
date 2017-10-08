@@ -4,18 +4,18 @@ It has a standard movement speed of 3 and a vision radius of 4.
 Each tank has 3 hitpoints and fires 1 shot dealing 1 damage.
 
 The one extra hitpoint makes the Tank unit very resilient to attacks from smaller units.
-Note that the Tank unit is mechanical and thus cannot benefit from [Trenches](Tile#Trenches) tiles.
+Note that the Tank unit is mechanical and thus cannot benefit from [Trenches](Tile#trenches) tiles.
 
 ## Move
 
-The Tank unit moves and attacks [as usual](Unit#Move).
+The Tank unit moves and attacks [as usual](Unit#move).
 
 ## Focus
 
-The Tank unit has the [Focus](Unit#Focus) ability.
+The Tank unit has the [Focus](Unit#focus) ability.
 
 ## Shell
 
 Shell is a damage ability with a range of 1.
 Each tank fires 1 shot dealing 3 damage.
-This damage is dealt in an [indiscriminate damage step](Damage#Indiscriminate).
+This damage is dealt in an [indiscriminate damage step](Damage#indiscriminate).
