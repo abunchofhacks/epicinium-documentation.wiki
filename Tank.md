@@ -1,0 +1,13 @@
+The Tank unit is an armored [unit](Unit) that can fulfil both offensive and defensive roles.
+It is produced at [Industry](Industry) tiles for a cost of 10.
+It has a standard movement speed of 3 and a vision radius of 4.
+Each tank has 3 hitpoints and fires 1 shot dealing 1 damage.
+
+The one extra hitpoint makes the Tank unit very resilient to attacks from smaller units.
+Note that the Tank unit is mechanical and thus cannot benefit from [Trenches](Trenches) tiles.
+
+### Shell
+
+Shell is a damage ability with a range of 1.
+Each tank fires 1 shot dealing 3 damage.
+This damage is dealt in an [indiscriminate damage step](Damage#Indiscriminate).
