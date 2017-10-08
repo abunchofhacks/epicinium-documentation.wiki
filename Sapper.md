@@ -5,7 +5,15 @@ Each sapper only has 1 hitpoint and fires 1 shot dealing 1 damage.
 
 Sappers are very weak in direct combat, but they make up for this with their extremely powerful Bombard ability.
 
-### Bombard
+## Move
+
+The Sapper unit moves and attacks [as usual](Unit#Move).
+
+## Focus
+
+The Sapper unit has the [Focus](Unit#Focus) ability.
+
+## Bombard
 
 Bombard is a damage ability with minimum range 2 and maximum range 10.
 Each sapper fires 1 shot dealing 3 damage.

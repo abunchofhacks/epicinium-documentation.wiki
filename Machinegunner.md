@@ -7,10 +7,18 @@ Each machinegunner has 2 hitpoints but fires 3 shots per attack, each dealing 1 
 The high damage potential of the Machinegunner makes it a very deadly unit,
 but its greatest vulnerability is being attacked before it can fire a single shot.
 
-### Trenches
+## Move
+
+The Machinegunner unit moves and attacks [as usual](Unit#Move).
+
+## Focus
+
+The Machinegunner unit has the [Focus](Unit#Focus) ability.
+
+## Trenches
 
 In order to improve their survivability, the Machinegunner unit can dig trenches,
-shaping any [Grass](Tile#Grass), [Dirt](Tile#Dirt), [Desert](Tile#Desert), [Stone](Tile#Stone) or [Forest](Tile#Forest) tile into a [Trenches](Trenches) tile.
+shaping any [Grass](Tile#Grass), [Dirt](Tile#Dirt), [Desert](Tile#Desert), [Stone](Tile#Stone) or [Forest](Tile#Forest) tile into a [Trenches](Tile#Trenches) tile.
 Non-mechanical ground units standing on a Trenches tile become entrenched.
 If a unit is [attacked](Damage#Attack) while it is entrenched,
 the Trenches tile provides 3 *miss chances*, absorbing up to three shots.

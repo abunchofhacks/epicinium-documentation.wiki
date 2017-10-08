@@ -3,7 +3,7 @@ It can be produced at an [Airfield](Airfield) tile for a cost of 20.
 It has a movement speed of 1, but a vision radius of 10.
 The zeppelin has 3 hitpoints.
 
-### Air units
+## Move
 
 As an air unit, the Zeppelin unit cannot attack or be attacked.
 Zeppelins can only be harmed by indiscriminate damage abilities
@@ -11,7 +11,7 @@ such as [Bombard](Sapper#Bombard) or [Shell](Tank#Shell), or by [firestorm](Weat
 However, if an air unit is ordered to move into a space occupied by
 an enemy air unit, it will crash into it, killing both units instantly.
 
-### Drop gas
+## Drop gas
 
 The Zeppelin unit can drop 2 stacks of [gas](Gas) onto the space below it.
 This ability does no immediate damage.
