@@ -1,7 +1,7 @@
 A **tile** occupies a space on the map.
 Some tiles consist of between 1 and 5 *figures*.
 These figures can take damage and be killed during [indiscriminate damage steps](Damage#indiscriminate).
-When such a tile loses all its figures,
+When a tile is involved in a damage step and has no figures at the end,
 it is destroyed and becomes a different type of tile.
 
 There are eight types of neutral tiles:

@@ -18,7 +18,7 @@ The Machinegunner unit has the [Focus](Unit#focus) ability.
 ## Trenches
 
 In order to improve their survivability, the Machinegunner unit can dig trenches,
-shaping any [Grass](Tile#grass), [Dirt](Tile#dirt), [Desert](Tile#desert), [Stone](Tile#stone) or [Forest](Tile#forest) tile into a [Trenches](Tile#trenches) tile.
+shaping any [Grass](Grass), [Dirt](Dirt), [Desert](Desert), [Stone](Stone) or [Forest](Forest) tile into a [Trenches](Trenches) tile.
 Non-mechanical ground units standing on a Trenches tile become entrenched.
 If a unit is [attacked](Damage#attack) while it is entrenched,
 the Trenches tile provides 3 *miss chances*, absorbing up to three shots.

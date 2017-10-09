@@ -14,5 +14,5 @@ it is extremely susceptible to [attacks of opportunity](Unit#attack-of-opportuni
 ## Settle
 
 For a cost of 4,
-the Settler unit can settle on a [Grass](Tile#grass), [Dirt](Tile#dirt), [Desert](Tile#desert), [Stone](Tile#stone) or [Forest](Tile#forest) tile,
+the Settler unit can settle on a [Grass](Grass), [Dirt](Dirt), [Desert](Desert), [Stone](Stone) or [Forest](Forest) tile,
 replacing that tile and itself with a Settlement tile with 1 building.

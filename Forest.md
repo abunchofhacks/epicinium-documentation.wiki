@@ -1,0 +1,5 @@
+The Forest tile helps nearby [City](City) and [Settlement](Settlement) tiles grow
+and protects against [Chaos](Chaos).
+Its maximum size is 5,
+and each tree of a Forest tile has 1 hitpoint.
+When destroyed, a Forest tile becomes a [Grass](Grass) tile.
