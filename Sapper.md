@@ -17,7 +17,8 @@ The Sapper unit has the [Focus](Unit#focus) ability.
 
 Bombard is a damage ability with minimum range 2 and maximum range 10.
 Each sapper fires 1 shot dealing 3 damage.
-Damage is dealt in an [indiscriminate damage step](Damage#indiscriminate).
+Damage is dealt in an [indiscriminate damage step](Damage#indiscriminate),
+which means it can also hit friendly units or buildings.
 
 Note that the maximum range of Bombard extends beyond the vision radius of most units.
 If a Sapper unit bombards a tile outside of its owner's vision,

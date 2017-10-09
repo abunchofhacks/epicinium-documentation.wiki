@@ -18,4 +18,5 @@ The Tank unit has the [Focus](Unit#focus) ability.
 
 Shell is a damage ability with a range of 1.
 Each tank fires 1 shot dealing 3 damage.
-This damage is dealt in an [indiscriminate damage step](Damage#indiscriminate).
+This damage is dealt in an [indiscriminate damage step](Damage#indiscriminate),
+which means it can also hit friendly units or buildings.

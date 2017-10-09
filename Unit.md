@@ -15,7 +15,7 @@ There are six types of units:
 [Sapper](Sapper),
 [Tank](Tank),
 [Settler](Settler),
-and [Zeppelin](Zeppelin)
+and [Zeppelin](Zeppelin).
 
 ## Move
 
