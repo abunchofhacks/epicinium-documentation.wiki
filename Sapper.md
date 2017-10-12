@@ -1,6 +1,6 @@
 The Sapper unit is a long-ranged siege [unit](Unit).
 It is produced at the [Barracks](Barracks) tile for a cost of 8.
-Its movement speed is 3 and it has a vision radius of 4.
+Its movement speed is 3 and it has a[vision radius](Map#vision) of 4.
 Each sapper only has 1 hitpoint and fires 1 shot dealing 1 damage.
 
 Sappers are very weak in direct combat, but they make up for this with their extremely powerful Bombard ability.

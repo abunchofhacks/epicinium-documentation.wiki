@@ -1,7 +1,7 @@
 The Rifleman unit is the bread and butter [unit](Unit) of any army.
 It can be produced at a [City](City) or [Settlement](Settlement) tile for a cost of 3.
 Its movement speed is 4, one more than most other units,
-and it has a vision radius of 4.
+and it has a [vision radius](Map#vision) of 4.
 Each figure in a Rifleman unit has 2 hitpoints
 and fires 1 shot that deals 1 damage.
 

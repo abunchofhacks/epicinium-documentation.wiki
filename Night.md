@@ -2,7 +2,7 @@ In this [phase](Time), non-neutral populated [tiles](Tile) are active.
 
 Each [City](City) and [Settlement](Settlement) tile
 may gain one powered stack if the total *niceness* of its
-surroundings is greater than the tile's current power.
+[surroundings](Map) is greater than the tile's current power.
 For each such tile
 every [Grass](Grass) and [Forest](Forest) tile
 that is not covered by [snow](Snow)

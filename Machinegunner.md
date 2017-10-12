@@ -1,7 +1,7 @@
 The Machinegunner unit is a strong defense-oriented [unit](Unit).
 It is produced at [Barracks](Barracks) tiles for a cost of 6.
 Its movement speed is only 2, making it less effective at rushing enemies.
-Its vision radius is 4.
+Its [vision radius](Map#vision) is 4.
 Each machinegunner has 2 hitpoints but fires 3 shots per attack, each dealing 1 damage.
 
 The high damage potential of the Machinegunner makes it a very deadly unit,

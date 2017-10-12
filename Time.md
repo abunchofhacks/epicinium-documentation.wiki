@@ -7,9 +7,9 @@ each consisting of the following *phases*:
 
 Every two rounds form a *season*.
 At the start of a season is a Weather phase where
-the temperature and humidity or every [space](Space) changes,
+the temperature and humidity or every [space](Map) changes,
 which can cause the [tile](Tile) on that space to change.
-This is followed by a planning phase where players decide what orders to give their tiles and units.
+This is followed by a planning phase where players decide what orders to give their tiles and [units](Unit).
 These orders are executed in the action phase.
 In the decay phase, [Gas](gas) and [firestorm](Firestorm) wreak havoc.
 The second round of each season begins with a Night phase,

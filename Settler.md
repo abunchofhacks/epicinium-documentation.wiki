@@ -1,6 +1,6 @@
 The Settler unit is a civilian [unit](Unit) that can create new [Settlements](Settlement).
 It is produced at a [City](City) tile for a cost of 1.
-It has a movement speed of 1 and a vision radius of only 2.
+It has a movement speed of 1 and a [vision radius](Map#vision) of only 2.
 The settler has only 1 hitpoint and cannot attack.
 
 ## Move

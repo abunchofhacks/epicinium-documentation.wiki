@@ -1,4 +1,4 @@
-A **tile** occupies a space on the map.
+A **tile** occupies a space on the [map](Map).
 Some tiles consist of between 1 and 5 *figures*.
 These figures can take damage and be killed during [indiscriminate damage steps](Damage#indiscriminate).
 When a tile is involved in a damage step and has no figures at the end,

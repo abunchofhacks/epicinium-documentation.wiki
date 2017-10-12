@@ -1,12 +1,13 @@
 The City tile is a key part of any game of Epicinium,
 since losing all your City tiles causes you to lose the game.
 A [Settlement](Settlement) tile can be upgraded to a City tile at the cost of 10.
-Its maximum size is 5 and its vision radius is 2.
+Its maximum size is 5 and its [vision radius](Map#vision) is 2.
 Each building of a City tile has 3 hitpoints.
 When destroyed, a City tile becomes a [Stone](Stone) tile.
 
-City tiles generate income at night.
-A City tile will only gain power at night if its surroundings are sufficiently natural;
+City tiles generate income at [night](Night).
+A City tile will only gain power at night
+if its [surroundings](Map) are sufficiently natural;
 the number of [Grass](Grass) and [Forest](Forest) tiles
 that are not covered by [snow](Snow),
 plus half the number of other natural or snowed tiles,

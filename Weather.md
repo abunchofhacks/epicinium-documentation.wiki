@@ -2,7 +2,8 @@ This [phase](Time) takes place right after a season change.
 
 ### Seasonal changes
 
-First, the [temperature](Temperature) changes based on the current season.
+First, the [temperature](Temperature) of each [space](Map)
+changes based on the current season.
 At the start of summer the temperature rises by 20 degrees;
 at the start of autumn it falls by 20 degrees;
 at the start of winter it falls by 10 degrees;

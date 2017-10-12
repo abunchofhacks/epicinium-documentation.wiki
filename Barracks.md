@@ -1,10 +1,11 @@
 The Barracks tile trains the [Machinegunner](Machinegunner) and [Sapper](Sapper) units.
 A Barracks tile can be expanded from a [City](City) tile at the cost of 5.
-Its maximum size is 3 and its vision radius is 2.
+Its maximum size is 3 and its [vision radius](Map#vision) is 2.
 Each building of a Barracks tile has 3 hitpoints.
 When destroyed, a Barracks tile becomes a [Stone](Stone) tile.
 
-A Barracks tile will only gain power at night if its surroundings are sufficiently populated;
+A Barracks tile will only gain power at [night](Night)
+if its [surroundings](Map) are sufficiently populated;
 the number of [City](City) and [Settlement](Settlement) tiles
 must be greater than its current power.
 
