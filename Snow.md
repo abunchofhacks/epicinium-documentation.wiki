@@ -1,0 +1,13 @@
+Each [space](Map) can have a Snow marker.
+
+Snow occurs when the [temperature](Temperature) in a space
+drops to 0 degrees or less
+and the relative [humidity](Humidity) is 50 percent or more.
+
+Snow slows the [movement speed](Unit#move) of ground units to 1.
+
+At [night](Night),
+a [City](City) or [Settlement](Settlement) tile
+considers all snowed tiles just as natural as [Dirt](Dirt),
+thus reducing the positive effect of [Grass](Grass) and [Forest](Forest) tiles
+but also negating the drawback of non-natural tiles such as [Stone](Stone).

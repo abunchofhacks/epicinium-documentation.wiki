@@ -7,4 +7,9 @@ We recommend reading the [tutorial page](https://github.com/SLiV9/epicinium/blob
 before playing your first game.
 
 Looking for a more in-depth explanation of the game rules?
-Try the [rulebook](Rulebook).
+Take a look at the articles on
+[rounds and phases](Time),
+[tiles](Tile),
+[units](Unit),
+or [damage distribution](Damage).
+Or use the sidebar to look for an article of your choice.

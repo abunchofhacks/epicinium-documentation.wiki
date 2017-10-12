@@ -1,3 +1,7 @@
 [Home](Home)
 | [Tutorial](https://github.com/SLiV9/epicinium/blob/master/Tutorial.md)
-| [Rulebook](Rulebook)
+| [Rounds and Phases](Time)
+| [Weather](Weather)
+| [Tiles](Tile)
+| [Units](Tile)
+| [Damage](Damage)
