@@ -26,4 +26,4 @@ Note that being entrenched does not offer any protection
 during [indiscriminate damage steps](Damage#indiscriminate) such as those caused by bombardments or [gas](Gas).
 The unit stops being entrenched when it moves out of the Trenches tile.
 
-Like [snowed](Weather#snow) tiles, Trenches tiles slow the movement speed of ground units to 1.
+Like [snowed](Snow) tiles, Trenches tiles slow the movement speed of ground units to 1.

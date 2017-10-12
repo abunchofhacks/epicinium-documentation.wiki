@@ -25,7 +25,8 @@ The amount of steps a unit can take during a single action phase
 is limited by its movement speed.
 If the unit does not completes its move order, it will continue its path on subsequent turns.
 
-If a ground unit moves onto a [snowed](Weather#snow) tile or on a [Trenches](Trenches) tile,
+If a ground unit moves onto a [snowed](Snow) tile
+or on a [Trenches](Trenches) tile,
 it must stop moving.
 If it starts its turn on such a tile, its movement speed is reduced to 1 that turn.
 

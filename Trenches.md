@@ -7,4 +7,4 @@ The Trenches tile itself is indestructible.
 
 As a non-natural tile, it is hurtful to the growth of nearby [City](City) and [Settlement](Settlement) tiles.
 
-Like [snowed](Weather#snow) tiles, Trenches tiles slow the movement speed of ground units to 1.
+Like [snowed](Snow) tiles, Trenches tiles slow the movement speed of ground units to 1.

@@ -7,7 +7,8 @@ The zeppelin has 3 hitpoints.
 
 As an air unit, the Zeppelin unit cannot attack or be attacked.
 Zeppelins can only be harmed by indiscriminate damage abilities
-such as [Bombard](Sapper#bombard) or [Shell](Tank#shell), or by [firestorm](Weather#firestorm).
+such as [Bombard](Sapper#bombard) or [Shell](Tank#shell),
+or by [firestorm](Firestorm).
 However, if an air unit is ordered to move into a space occupied by
 an enemy air unit, it will crash into it, killing both units instantly.
 

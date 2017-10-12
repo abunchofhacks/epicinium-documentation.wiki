@@ -1,0 +1,20 @@
+The game is played in *rounds*,
+each consisting of the following *phases*:
+1. [Weather phase](Weather) or [Night phase](Night)
+1. [Planning phase](Planning)
+1. [Action phase](Action)
+1. [Decay phase](Decay)
+
+Every two rounds form a *season*.
+At the start of a season is a Weather phase where
+the temperature and humidity or every [space](Space) changes,
+which can cause the [tile](Tile) on that space to change.
+This is followed by a planning phase where players decide what orders to give their tiles and units.
+These orders are executed in the action phase.
+In the decay phase, [Gas](gas) and [firestorm](Firestorm) wreak havoc.
+The second round of each season begins with a Night phase,
+where populated tiles gain power and generate income.
+Then that round continues with a planning phase, an action phase and
+a decay phase.
+
+The game starts in Spring, with a [Setup phase](Setup) instead of the first growth phase.

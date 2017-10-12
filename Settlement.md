@@ -6,7 +6,8 @@ When destroyed, a Settlement tile becomes a [Stone](Stone) tile.
 
 Like City tiles,
 a Settlement tile will only gain power at night if its surroundings are sufficiently natural;
-the number of [Grass](Grass) and [Forest](Forest) tiles without [snow](Weather#snow),
+the number of [Grass](Grass) and [Forest](Forest) tiles
+that are not covered by [snow](Snow),
 plus half the number of other natural or snowed tiles,
 must be greater than its current power.
 
