@@ -34,7 +34,7 @@ If it starts its turn on such a tile, its movement speed is reduced to 1 that tu
 
 A unit that can attack will automatically perform an *active attack*
 when attempting to move into a space that is occupied by an enemy ground unit.
-Each figure of the attacking unit will fire in a single [attack damage step](Damage#attack)
+Each figure of the attacking unit will fire in a single [targeted damage step](Damage#targeted)
 with the enemy unit as the target.
 If the targeted ground unit survives and can attack,
 it will perform a *reactive attack*.
@@ -43,7 +43,7 @@ it will perform a *reactive attack*.
 
 If a unit that can attack survives an active or focussed attack,
 it will retaliate.
-Each figure of the retaliating unit will fire in a single attack damage step
+Each figure of the retaliating unit will fire in a single targeted damage step
 with the unit that performed the active attack as the target.
 
 ### Bypass Move
@@ -65,14 +65,14 @@ Units can only bypass a single unit when performing a bypass attack.
 
 If the bypass attack is followed by a reactive attack,
 the bypassed unit will provide a single figure for that reactive attacks's
-attack damage step.
+targeted damage step.
 
 ### Attack of Opportunity
 
 If there are any hostile ground units in adjacent spaces as a ground unit
 starts to move, the moving unit is subject to an *attack of opportunity*.
 Only enemy units that have an attack are considered hostile in this case.
-Before the move is completed, a single attack damage step is started with
+Before the move is completed, a single targeted damage step is started with
 each of the adjacent enemy ground units as attackers
 and the moving unit as the target.
 If the moving unit is dead at the end of this damage step, it fails to move.
@@ -94,7 +94,7 @@ Either way, the unit will keep its Focus order indefinitely.
 When a unit starts a focussed attack,
 it will be joined by all ground units owned by the same player
 in spaces adjacent to the target space.
-All those units will fire in a single attack damage step,
+All those units will fire in a single targeted damage step,
 with the focussed unit as its sole target.
 
 If the focussed unit survives and can attack,

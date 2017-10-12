@@ -4,4 +4,19 @@ At the end of the planning phase, players hand in up to 5 orders,
 which are added to their existing list of orders;
 if any tile or unit now has two orders, the oldest order is discarded.
 
+Tiles can be given
+[Produce](Tile#produce),
+[Expand](Tile#expand),
+[Upgrade](Tile#upgrade)
+and [Stop](Tile#stop) orders.
+Units can be given
+[Move](Unit#move),
+[Focus](Unit#focus),
+[Bombard](Sapper#bombard),
+[Shell](Tank#shell),
+[Bomb](Zeppelin#drop-gas),
+[Shape](Machinegunner#trenches),
+[Settle](Settler#settle)
+and [Stop](Unit#stop) orders.
+
 These orders are executed in the [Action phase](Action).

@@ -55,3 +55,11 @@ The tile must have at least one power and cannot be occupied by a ground unit.
 The owner must also have sufficient funds to perform the upgrade.
 If the upgrade fails for any of these three reasons,
 the tile will try again in subsequent turns.
+
+## Stop
+
+All tiles can be given a Stop order.
+A tile given a stop order will not act on its own during its turn.
+
+Stop orders may be useful if you wish to cancel a previously given order
+without giving it a produce, expand or upgrade order.
