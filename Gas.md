@@ -12,6 +12,8 @@ in an [indiscriminate damage step](Damage#indiscriminate).
 After this damage is dealt, all spaces with Gas lose 1 stack of Gas.
 Spaces that had 2 stacks of Gas cause surrounding spaces
 to have at least 1 stack.
+The humidity of spaces that still have Gas drops by 10 percent point,
+but not below 39 percent.
 
 Gas can be dropped by [Zeppelin](Zeppelin) units.
 Gas is also leaked by Zeppelin units,
