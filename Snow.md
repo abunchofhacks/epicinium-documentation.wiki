@@ -8,6 +8,6 @@ Snow slows the [movement speed](Unit#move) of ground units to 1.
 
 At [night](Night),
 a [City](City) or [Settlement](Settlement) tile
-considers all snowed tiles just as natural as [Dirt](Dirt),
+considers all snowed tiles just as nice as [Water](Water),
 thus reducing the positive effect of [Grass](Grass) and [Forest](Forest) tiles
-but also negating the drawback of non-natural tiles such as [Stone](Stone).
+but also negating the drawback of tiles such as [Dirt](Dirt) and [Stone](Stone).

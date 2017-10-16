@@ -9,7 +9,7 @@ a Settlement tile will only gain power at [night](Night)
 if its [surroundings](Map) are sufficiently natural;
 the number of [Grass](Grass) and [Forest](Forest) tiles
 that are not covered by [snow](Snow),
-plus half the number of other natural or snowed tiles,
+plus half the number of Water tiles amd snowed tiles,
 must be greater than its current power.
 
 During the Autumn growth phase, a Settlement tile emits 2 stacks of [Chaos](Chaos).

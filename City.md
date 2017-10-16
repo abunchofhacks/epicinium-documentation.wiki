@@ -10,7 +10,7 @@ A City tile will only gain power at night
 if its [surroundings](Map) are sufficiently natural;
 the number of [Grass](Grass) and [Forest](Forest) tiles
 that are not covered by [snow](Snow),
-plus half the number of other natural or snowed tiles,
+plus half the number of Water tiles and snowed tiles,
 must be greater than its current power.
 
 During the Autumn growth phase, a City tile emits 5 stacks of [Chaos](Chaos).

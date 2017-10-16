@@ -5,6 +5,6 @@ Note that being entrenched does not offer any protection
 during [indiscriminate damage steps](Damage#indiscriminate) such as those caused by bombardments or [gas](Gas).
 The Trenches tile itself is indestructible.
 
-As a non-natural tile, it is hurtful to the growth of nearby [City](City) and [Settlement](Settlement) tiles.
+The Trenches tile is hurtful to the growth of nearby [City](City) and [Settlement](Settlement) tiles.
 
 Like [snowed](Snow) tiles, Trenches tiles slow the movement speed of ground units to 1.
