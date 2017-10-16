@@ -10,7 +10,7 @@ to the tile and any ground and air units in that space
 in an [indiscriminate damage step](Damage#indiscriminate).
 If the space has at least 1 stack of [Gas](Gas),
 the Gas deals 3 shots of 1 damage
-to the tile and any ground unit in that space
+to any ground unit in that space
 in a separate indiscriminate damage step.
 
 Afterwards, all spaces that have Gas lose one stack.

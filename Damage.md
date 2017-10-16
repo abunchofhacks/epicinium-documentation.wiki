@@ -80,11 +80,11 @@ the body's hitpoints are reduced by 1, but not below 1.
 ## Aftermath
 
 Units lose one figure for every body that takes lethal damage.
-In case of a targeted attack, tiles that have powered buildings lose one power
-if the collateral body took lethal damage.
-In case of an indiscriminate damage effect,
-tiles with buildings or trees lose one building or tree for every body
-that took lethal damage;
+In case of a targeted attack, tiles that have buildings or trees
+lose one if the collateral body took lethal damage;
+if the tile has powered buildings then the tile will lose one of them.
+In case of an indiscriminate damage effect, tiles with buildings or trees
+lose one for every body that took lethal damage;
 whether they also lose power depends on which buildings are lost.
 
 If a damage step causes a unit to be left with no figures, the unit is killed.
