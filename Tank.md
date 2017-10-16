@@ -20,3 +20,5 @@ Shell is a damage ability with a range of 1.
 Each tank fires 1 shot dealing 3 damage.
 This damage is dealt in an [indiscriminate damage step](Damage#indiscriminate),
 which means it can also hit friendly units or buildings.
+After the first volley, each tank fires 1 more shot dealing 3 damage
+in a second indiscriminate damage step.
