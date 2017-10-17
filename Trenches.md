@@ -3,8 +3,11 @@ If a unit is [attacked](Damage#targeted) while it is entrenched,
 the Trenches tile provides 3 *miss chances*, absorbing up to three shots.
 Note that being entrenched does not offer any protection
 during [indiscriminate damage steps](Damage#indiscriminate) such as those caused by bombardments or [gas](Gas).
+If a unit moves out of a Trenches tile, it is no longer entrenched
+and therefore the Trenches tile does not offer any protection
+during an attack of opportunity.
 The Trenches tile itself is indestructible.
 
 The Trenches tile is hurtful to the growth of nearby [City](City) and [Settlement](Settlement) tiles.
 
-Like [snowed](Snow) tiles, Trenches tiles slow the movement speed of ground units to 1.
+Non-mechanical ground units that move onto an unoccupied Trenches tile must stop moving to become entrenched.

@@ -26,9 +26,12 @@ is limited by its movement speed.
 If the unit does not completes its move order, it will continue its path on subsequent turns.
 
 If a ground unit moves onto a [snowed](Snow) tile
-or on a [Trenches](Trenches) tile,
-it must stop moving.
-If it starts its turn on such a tile, its movement speed is reduced to 1 that turn.
+or starts its turn on a snowed tile,
+its movement speed is reduced by 1 for that turn.
+This slow effect does not stack with itself.
+If a non-mechanical ground unit moves onto a [Trenches](Trenches) tile,
+it must stop moving
+unless it is [bypassing](Unit#bypass-move) a unit already on that tile.
 
 ### Active Attack
 
