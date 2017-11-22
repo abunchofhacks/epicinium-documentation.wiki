@@ -4,7 +4,7 @@ that affects the changes in weather on that space
 during the [Weather phase](Weather).
 
 Spaces with a humidity of 50 percent or more
-and a [temperature](Temperature) between 10 and 39 degrees (inclusive)
+and a [temperature](Temperature) between 10 and 29 degrees (inclusive)
 support the growth of [Grass](Grass) from [Dirt](Dirt)
 and of [Forests](Forest) from Grass.
 

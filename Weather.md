@@ -67,7 +67,7 @@ In spaces where the humidity is 39 percent or less,
 If the humidity is 29 percent or less,
 Dirt tiles become [Desert](Desert).
 In spring,
-Grass tiles in spaces that have temperatures between 10 and 39
+Grass tiles in spaces that have temperatures between 10 and 29
 degrees (inclusive) and a humidity of 50 percent or more,
 have a 50% chance
 to transform into Forest tiles with one stack;

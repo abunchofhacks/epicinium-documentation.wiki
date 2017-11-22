@@ -3,7 +3,7 @@ between -75 and +125 degrees celcius
 that affects the changes in weather on that space
 during the [Weather phase](Weather).
 
-Spaces with a temperature between 10 and 39 degrees (inclusive)
+Spaces with a temperature between 10 and 29 degrees (inclusive)
 and a [humidity](Humidity) of 50 percent or more
 support the growth of [Grass](Grass) from [Dirt](Dirt)
 and of [Forests](Forest) from Grass.
