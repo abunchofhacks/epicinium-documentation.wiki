@@ -90,10 +90,10 @@ lose one for every body that took lethal damage;
 whether they also lose power depends on which buildings are lost.
 
 If a damage step causes a unit to be left with no figures, the unit is killed.
-If a tile loses all its buildings or trees, it is *destroyed*;
+If a tile has no buildings or trees at the end of a damage step, it is *destroyed*;
 [Forest](Forest) tiles become [Grass](Grass) tiles,
 Grass tiles become [Dirt](Dirt) tiles,
 and [City](City) tiles and other populated tiles
 become [Stone](Stone) tiles.
-When units are killed or when tiles are destroyed,
-they may cause the space they are in to gain a stack of Gas, up to 1.
+When certain units and tiles are destroyed,
+they cause the space they are in to gain a stack of Gas, up to 1.
