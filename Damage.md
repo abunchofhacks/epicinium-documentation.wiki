@@ -58,6 +58,8 @@ If the damage effect only targets ground,
 the tile and the ground unit both provide bodies based on their types.
 If the damage effect targets both ground and air,
 any air unit that is present also provides a body based on its type.
+[Trample](Tank#move) damage steps target the tile specifically,
+so only the tile provides bodies based on its type.
 
 Each unit supplies a number of bodies equal to
 the number of figures it has;

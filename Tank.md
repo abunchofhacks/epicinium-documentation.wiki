@@ -10,6 +10,11 @@ The Tank unit is mechanical and cannot benefit from [Trenches](Trenches) tiles.
 
 The Tank unit moves and attacks [as usual](Unit#move).
 
+After a Tank unit has moved, it deals trample damage to the tile it has moved to.
+Each tank fires 1 shot dealing 1 damage.
+This damage is dealt in an [indiscriminate damage step](Damage#indiscriminate)
+involving only the tile.
+
 ## Focus
 
 The Tank unit has the [Focus](Unit#focus) ability.
