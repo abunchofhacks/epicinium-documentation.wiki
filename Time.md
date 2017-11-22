@@ -18,3 +18,6 @@ Then that round continues with a planning phase, an action phase and
 a decay phase.
 
 The game starts in Spring, with a [Setup phase](Setup) instead of the first growth phase.
+
+At the end of every Decay phase, players without [City](City) tiles are [defeated](Defeat).
+If all players but one are defeated, the game ends.

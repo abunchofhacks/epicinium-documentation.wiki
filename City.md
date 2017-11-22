@@ -1,5 +1,5 @@
 The City tile is a key part of any game of Epicinium,
-since losing all your City tiles causes you to lose the game.
+since losing all your City tiles causes you to [lose the game](Defeat).
 A [Settlement](Settlement) tile can be upgraded to a City tile at the cost of 10.
 Its maximum size is 5 and its [vision radius](Map#vision) is 2.
 Each building of a City tile has 3 hitpoints.

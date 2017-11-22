@@ -5,3 +5,4 @@
 | [Tiles](Tile)
 | [Units](Tile)
 | [Damage](Damage)
+| [Rating](Rating)
