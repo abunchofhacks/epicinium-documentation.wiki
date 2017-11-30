@@ -3,4 +3,4 @@ Although it does have 5 figures
 and can be part of an [indiscriminate damage step](Damage#indiscriminate),
 the figures have 100 hitpoints making them indestructible.
 
-The Mountain tile is hurtful to the growth of nearby [City](City) and [Settlement](Settlement) tiles.
+The Mountain tile is harmful to the growth of nearby [City](City), [Town](Town) and [Farm](Farm) tiles.

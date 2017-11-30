@@ -4,15 +4,15 @@ This [phase](Time) takes place right after a season change.
 
 First, the [temperature](Temperature) of each [space](Map)
 changes based on the current season.
-At the start of summer the temperature rises by 20 degrees;
-at the start of autumn it falls by 20 degrees;
+At the start of summer the temperature rises by 15 degrees;
+at the start of autumn it falls by 15 degrees;
 at the start of winter it falls by 10 degrees;
 and at the start of spring it rises by 10 degrees.
 
 On top of that, a space's temperature changes by an additional amount
 for each [Chaos](Chaos) counter on that space.
-At the start of summer it rises by an additional 5 degrees per counter;
-at the start of autumn it falls by an additional 15 degrees per counter;
+At the start of summer it rises by an additional 10 degrees per counter;
+at the start of autumn it falls by an additional 20 degrees per counter;
 at the start of winter it falls by an additional 10 degrees per counter;
 and at the start of spring it rises by an additional 20 degrees per counter.
 
@@ -43,7 +43,7 @@ and all other tiles 2 counters.
 If a space would gain a Chaos counter but one or more surrounding space have
 less Chaos, a random such tile will gain the counter instead.
 [Forest](Forest) tiles don't gain Chaos counters directly;
-these Chaos counters are discarded instead.
+these Chaos counters are discarded.
 However Forest tiles can gain Chaos counters indirectly
 from surrounding spaces that have more Chaos.
 
@@ -63,11 +63,15 @@ degrees or more, or if the temperature is -50 degrees or less.
 After these seasonal changes, natural tiles can grow or transform.
 Only one effect can take place in each space.
 In spaces where the humidity is 39 percent or less,
-[Grass](Grass) tiles become [Dirt](Dirt).
+[Grass](Grass) tiles become [Dirt](Dirt) and
+[Crops](Crops) tiles become [Soil](Soil).
 If the humidity is 29 percent or less,
 Dirt tiles become [Desert](Desert).
+Soil tiles in spaces that have temperatures between 10 and 39
+degrees (inclusive) and a humidity of 50 percent or more,
+transform into Crops tiles.
 In spring,
-Grass tiles in spaces that have temperatures between 10 and 29
+Grass tiles in spaces that have temperatures between 10 and 39
 degrees (inclusive) and a humidity of 50 percent or more,
 have a 50% chance
 to transform into Forest tiles with one stack;

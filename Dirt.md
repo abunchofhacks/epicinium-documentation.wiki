@@ -1,4 +1,4 @@
 The Dirt tile is a remnant of a destroyed [Grass](Grass) tile.
 The Dirt tile itself is indestructible.
 
-The Dirt tile is hurtful to the growth of nearby [City](City) and [Settlement](Settlement) tiles.
+The Dirt tile is harmful to the growth of nearby [City](City), [Town](Town) and [Farm](Farm) tiles.

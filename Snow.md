@@ -8,7 +8,7 @@ Snow slows the [movement speed](Unit#move) of ground units by 1.
 This effect does not stack.
 
 At [night](Night),
-a [City](City) or [Settlement](Settlement) tile
+a [City](City), [Town](Town) or [Farm](Farm) tile
 considers all snowed tiles just as nice as [Water](Water),
 thus reducing the positive effect of [Grass](Grass) and [Forest](Forest) tiles
-but also negating the drawback of tiles such as [Dirt](Dirt) and [Stone](Stone).
+but also negating the drawback of tiles such as [Dirt](Dirt) and [Rubble](Rubble).

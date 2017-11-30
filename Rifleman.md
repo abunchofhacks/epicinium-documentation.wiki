@@ -1,5 +1,5 @@
 The Rifleman unit is the bread and butter [unit](Unit) of any army.
-It can be produced at a [City](City) or [Settlement](Settlement) tile for a cost of 3.
+It can be produced at a [City](City) tile for a cost of 3.
 Its movement speed is 4, one more than most other units,
 and it has a [vision radius](Map#vision) of 4.
 Each figure in a Rifleman unit has 2 hitpoints
@@ -20,5 +20,7 @@ The Rifleman unit has the [Focus](Unit#focus) ability.
 
 The Rifleman unit is the only unit that can capture tiles,
 which makes it a crucial part of any non-destructive strategy.
-To successfully capture a tile, the rifleman unit must consist of at least one rifleman per powered building on the tile.
-If unsuccesful, the Rifleman unit will keep trying to capture the tile in subsequent turns until it is given a new order.
+A Rifleman unit with a single figure can capture any tile regardless of
+the number of powered stacks that tile has.
+The Rifleman unit can capture all player-controlled tiles,
+including [Soil](Soil) and [Crops](Crops) tiles.

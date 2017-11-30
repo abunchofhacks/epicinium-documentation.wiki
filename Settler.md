@@ -1,11 +1,11 @@
-The Settler unit is a civilian [unit](Unit) that can create new [Settlements](Settlement).
-It is produced at a [City](City) tile for a cost of 1.
-It has a movement speed of 1 and a [vision radius](Map#vision) of only 2.
+The Settler unit is a civilian [unit](Unit) that can create new [City](City), [Town](Town) and [Farm](Farm) tiles.
+It is produced at a City, Town or Farm tile for the cost of 1.
+It has a movement speed of 3 and a [vision radius](Map#vision) of only 2.
 The settler has only 1 hitpoint and cannot attack.
 
 ## Move
 
-The Settler unit can [as usual](Unit#move) but cannot attack.
+The Settler unit can move [as usual](Unit#move) but cannot attack.
 If it would move into an enemy ground unit, it will simply stop moving instead.
 Other units will attack the Settler unit as normal.
 Note that because the Settler only has 1 figure with 1 hitpoint,
@@ -13,6 +13,14 @@ it is extremely susceptible to [attacks of opportunity](Unit#attack-of-opportuni
 
 ## Settle
 
-For a cost of 4,
-the Settler unit can settle on a [Grass](Grass), [Dirt](Dirt), [Desert](Desert), [Stone](Stone) or [Forest](Forest) tile,
-replacing that tile and itself with a Settlement tile with 1 building.
+The Settler unit can settle on a [Grass](Grass), [Dirt](Dirt), [Forest](Forest), [Soil](Soil) or [Crops](Crops) tile,
+replacing that tile and itself with a new tile with 1 building.
+
+For a cost of 2,
+the Settler unit can settle a Farm.
+
+For a cost of 10,
+the Settler unit can settle a Town.
+
+For a cost of 20,
+the Settler unit can settle a City.

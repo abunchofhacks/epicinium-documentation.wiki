@@ -8,6 +8,6 @@ and therefore the Trenches tile does not offer any protection
 during an attack of opportunity.
 The Trenches tile itself is indestructible.
 
-The Trenches tile is hurtful to the growth of nearby [City](City) and [Settlement](Settlement) tiles.
+The Trenches tile is harmful to the growth of nearby [City](City), [Town](Town) and [Farm](Farm) tiles.
 
 Non-mechanical ground units that move onto an unoccupied Trenches tile must stop moving to become entrenched.

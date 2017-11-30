@@ -5,11 +5,13 @@ during the [Weather phase](Weather).
 
 Spaces with a humidity of 50 percent or more
 and a [temperature](Temperature) between 10 and 29 degrees (inclusive)
-support the growth of [Grass](Grass) from [Dirt](Dirt)
-and of [Forests](Forest) from Grass.
+support the growth of [Crops](Crops) from [Soil](Soil)
+and of [Forests](Forest) from [Grass](Grass).
 
 Grass tiles in spaces with a humidity of 39 percent or less
 become Dirt.
+Crops tiles in spaces with a humidity of 39 percent or less
+become Soil.
 Dirt tiles in spaces with a humidity of 29 percent or less
 become [Desert](Desert).
 Spaces with a humidity of 19 percent or less

@@ -4,28 +4,35 @@ These figures can take damage and be killed during [indiscriminate damage steps]
 When a tile is involved in a damage step and has no figures at the end,
 it is destroyed and becomes a different type of tile.
 
-There are eight types of neutral tiles:
+There are nine types of neutral tiles:
 [Grass](Grass),
 [Dirt](Dirt),
 [Desert](Desert),
-[Stone](Stone),
+[Rubble](Rubble),
 [Forest](Forest),
 [Trenches](Trenches),
+[Ridge](Ridge),
 [Mountain](Mountain),
 and [Water](Water).
 
-There are five types of populated tiles:
+There are six types of populated tiles:
 [City](City),
-[Settlement](Settlement),
+[Town](Town),
+[Farm](Farm),
 [Barracks](Barracks),
 [Industry](Industry),
 and [Airfield](Airfield).
+
+There are two types of unpopulated ownable tiles:
+[Soil](Soil)
+and [Crops](Crops).
 
 ## Produce
 
 Some populated tiles can produce [units](Unit).
 The size of the unit is determined by the power of the tile;
 the unit will consist of one figure for each powered building the tile has.
+Producing a unit lowers the power of the tile by the number of figures created.
 
 When producing a ground unit (or an air unit),
 the tile must have at least one power and cannot already be occupied
@@ -37,7 +44,7 @@ the tile will try again in subsequent turns.
 ## Expand
 
 Some populated tiles can expand, transforming adjacent tiles into new populated tiles.
-Only [Grass](Grass), [Dirt](Dirt), [Desert](Desert), [Stone](Stone) and [Forest](Forest) tiles can be expanded upon.
+Only [Grass](Grass), [Dirt](Dirt), [Forest](Forest), [Soil](Soil) and [Crops](Crops) tiles can be expanded upon.
 
 The tile must have at least one power
 and the target tile cannot be occupied by a ground unit.
@@ -56,10 +63,23 @@ The owner must also have sufficient funds to perform the upgrade.
 If the upgrade fails for any of these three reasons,
 the tile will try again in subsequent turns.
 
+## Cultivate
+
+Some populated tiles can cultivate, transforming all surrounding tiles.
+Only [Grass](Grass), [Dirt](Dirt), [Forest](Forest), [Soil](Soil) and
+[Crops](Crops) tiles can be cultivated upon.
+
+Tiles that are occupied by a ground unit or that are owned by the player
+that gave the order are not transformed.
+
+The cultivating tile must have at least one power;
+if it does not have enough power,
+the tile will try again in subsequent turns.
+
 ## Stop
 
 All tiles can be given a Stop order.
 A tile given a stop order will not act on its own during its turn.
 
 Stop orders may be useful if you wish to cancel a previously given order
-without giving it a produce, expand or upgrade order.
+without giving it a new produce, expand, upgrade or cultivate order.
