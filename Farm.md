@@ -1,5 +1,5 @@
 The Farm tile can surround itself with [Crops](Crops) that generate income.
-The Farm tile can be built by a [Settler](Settler) unit at the cost of 2.
+The Farm tile can be built by a [Settler](Settler) unit at the cost of 5.
 Its maximum size is 1 and its [vision radius](Map#vision) is 2.
 Each building of a Farm tile has 3 hitpoints.
 When destroyed, a Farm tile becomes a [Rubble](Rubble) tile.
