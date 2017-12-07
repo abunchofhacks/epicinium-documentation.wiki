@@ -17,4 +17,4 @@ Afterwards, all spaces that have Gas lose one stack.
 Spaces that had 2 stacks of Gas
 cause surrounding spaces to have at least 1 stack of Gas.
 The humidity of spaces that still have Gas drops by 10 percent point,
-but not below 40 percent.
+but not below 35 percent.
