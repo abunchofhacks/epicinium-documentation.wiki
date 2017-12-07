@@ -28,7 +28,7 @@ If the season is now autumn,
 each [Industry](Industry) tile also causes the humidity
 of its own space and its surrounding spaces
 to drop by 10 percent points.
-This effect does not lower humidity below 29 percent.
+This effect does not lower humidity below 40 percent.
 
 Aridification does not stack;
 instead only the largest humidity drop per space actually takes place.
@@ -54,7 +54,7 @@ Then, spaces gain or lose markers depending on temperature and humidity.
 and the temperature is 0 degrees or less.
 [Frostbite](Frostbite) occurs if the temperature is -20 degrees or less.
 [Firestorm](Firestorm) occurs if the temperature is 70 degrees or more.
-[Bonedrought](Bonedrought) occurs if the humidity is 19 percent or less.
+[Bonedrought](Bonedrought) occurs if the humidity is less than 20 percent.
 [Death](Death) occurs if the humidity is 0 percent, if the temperature is 100
 degrees or more, or if the temperature is -50 degrees or less.
 
@@ -62,17 +62,17 @@ degrees or more, or if the temperature is -50 degrees or less.
 
 After these seasonal changes, natural tiles can grow or transform.
 Only one effect can take place in each space.
-In spaces where the humidity is 39 percent or less,
+In spaces where the humidity is less than 40 percent,
 [Grass](Grass) tiles become [Dirt](Dirt) and
 [Crops](Crops) tiles become [Soil](Soil).
-If the humidity is 29 percent or less,
+If the humidity is less than 30 percent,
 Dirt tiles become [Desert](Desert).
-Soil tiles in spaces that have temperatures between 10 and 39
-degrees (inclusive) and a humidity of 50 percent or more,
+Soil tiles in spaces that have temperatures between 10 and 40 degrees
+and a humidity of 50 percent or more,
 transform into Crops tiles.
 In spring,
-Grass tiles in spaces that have temperatures between 10 and 39
-degrees (inclusive) and a humidity of 50 percent or more,
+Grass tiles in spaces that have temperatures between 10 and 40 degrees
+and a humidity of 50 percent or more,
 have a 50% chance
 to transform into Forest tiles with one stack;
 Forest tiles in such spaces have a 50% chance to gain a stack.

@@ -16,7 +16,7 @@ During the Autumn growth phase, an Industry tile emits 25 stacks of [Chaos](Chao
 significantly more than other populated tiles.
 Additionally, the Industry tile also reduces the [humidity](Humidity)
 of its own space and surrounding spaces by 10 percent point per year,
-but not below 29 percent.
+but not below 40 percent.
 
 ## Produce
 
