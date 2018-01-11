@@ -16,10 +16,10 @@ it is extremely susceptible to [attacks of opportunity](Unit#attack-of-opportuni
 The Settler unit can settle on a [Grass](Grass), [Dirt](Dirt), [Forest](Forest), [Soil](Soil) or [Crops](Crops) tile,
 replacing that tile and itself with a new tile with 1 building.
 
-For a cost of 5,
+For a cost of 2,
 the Settler unit can settle a Farm.
 
-For a cost of 10,
+For a cost of 5,
 the Settler unit can settle a Town.
 
 For a cost of 20,

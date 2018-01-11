@@ -7,7 +7,8 @@ For each such tile
 every [Grass](Grass) and [Forest](Forest) tile
 that is not covered by [snow](Snow)
 provides one point of niceness
-and every Water tile and snowed tile provides half a point of niceness.
+and every Water tile, [Crops](Crops) tile and snowed tile
+provides half a point of niceness.
 The total is rounded down.
 If a tile would gain a powered stack but it already has reached its maximum
 amount of stacks, one of the unpowered stacks becomes powered.

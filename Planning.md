@@ -15,7 +15,7 @@ Units can be given
 [Bombard](Sapper#bombard),
 [Shell](Tank#shell),
 [Bomb](Zeppelin#drop-gas),
-[Shape](Machinegunner#trenches),
+[Shape](Gunner#trenches),
 [Settle](Settler#settle)
 and [Stop](Unit#stop) orders.
 

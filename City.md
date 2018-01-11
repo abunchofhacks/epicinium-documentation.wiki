@@ -10,7 +10,7 @@ A City tile will only gain power at night
 if its [surroundings](Map) are sufficiently natural;
 the number of [Grass](Grass) and [Forest](Forest) tiles
 that are not covered by [snow](Snow),
-plus half the number of Water tiles and snowed tiles,
+plus half the number of Water tiles, [Crops](Crops) tiles and snowed tiles,
 must be greater than its current power.
 
 During the Autumn growth phase, a City tile emits 5 stacks of [Chaos](Chaos).
@@ -18,12 +18,13 @@ During the Autumn growth phase, a City tile emits 5 stacks of [Chaos](Chaos).
 ## Produce
 
 The City tile can [produce](Tile#produce) a [Rifleman](Rifleman) unit at the cost of 3.
+The produced Rifleman unit will have at most 3 figure, even if the current power of the City tile is greater than 3.
 
 The City tile can produce a [Settler](Settler) unit at the cost of 1.
 The produced Settler unit will always have 1 figure, regardless of the current power of the City tile.
 
 ## Expand
 
-The City tile can [expand](Tile#expand) a [Barracks](Barracks) tile at the cost of 2.
+The City tile can [expand](Tile#expand) a [Barracks](Barracks) tile at no cost.
 
 The City tile can expand an [Industry](Industry) tile at the cost of 2.

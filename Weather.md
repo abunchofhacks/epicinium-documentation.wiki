@@ -20,15 +20,15 @@ and at the start of spring it rises by an additional 20 degrees per counter.
 
 Simultaneously each space
 where the original temperature is 50 degrees or more
-loses [humidity](Humidity);
-the humidity drops by 10 percent point if it is above 30 percent,
-and by 5 percent point otherwise.
+causes the [humidity](Humidity)
+of that space and all surrounding spaces
+to drop by 5 percent points.
 
-If the season is now autumn,
+Additionally,
 each [Industry](Industry) tile also causes the humidity
 of its own space and its surrounding spaces
 to drop by 10 percent points.
-This effect does not lower humidity below 40 percent.
+This effect does not lower humidity below 35 percent.
 
 Aridification does not stack;
 instead only the largest humidity drop per space actually takes place.

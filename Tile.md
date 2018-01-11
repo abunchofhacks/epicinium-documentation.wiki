@@ -75,6 +75,7 @@ that gave the order are not transformed.
 The cultivating tile must have at least one power;
 if it does not have enough power,
 the tile will try again in subsequent turns.
+Some tiles will automatically cultivate when they are built.
 
 ## Stop
 

@@ -1,4 +1,4 @@
-![Riflemen, Machinegunners, Sappers, Tanks, a Settler and a Zeppelin](https://i.imgur.com/LPXeozA.png "Riflemen, Machinegunners, Sappers, Tanks, a Settler and a Zeppelin")
+![Riflemen, Gunners, Sappers, Tanks, a Settler and a Zeppelin](https://i.imgur.com/LPXeozA.png "Riflemen, Gunners, Sappers, Tanks, a Settler and a Zeppelin")
 
 A **unit** consists of between 1 and 5 *figures*.
 When a unit attacks, each of its figures will fire;
@@ -11,7 +11,7 @@ A unit can continue to perform orders until it loses all its figures.
 
 There are six types of units:
 [Rifleman](Rifleman),
-[Machinegunner](Machinegunner),
+[Gunner](Gunner),
 [Sapper](Sapper),
 [Tank](Tank),
 [Settler](Settler),
