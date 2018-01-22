@@ -1,5 +1,6 @@
 The Zeppelin is the only air [unit](Unit) in the game.
-It can be produced at an [Airfield](Airfield) tile for a cost of 20.
+It can be produced at an [Airfield](Airfield) tile
+for a cost of 20.
 It has a movement speed of 1, but a [vision radius](Map#vision) of 10.
 The zeppelin has 3 hitpoints.
 

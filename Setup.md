@@ -11,6 +11,6 @@ Spaces start without any [Chaos](Chaos) counters or [Gas](Gas) on them.
 If the space is within the [vision](Map#vision) of that player,
 they also get to see any units that occupy that space.
 
-Then every player receives 10 starting income.
+Then every player receives 20 starting income.
 
 Once all players are ready, the planning phase begins.

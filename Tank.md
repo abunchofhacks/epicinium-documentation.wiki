@@ -1,5 +1,6 @@
 The Tank unit is an armored [unit](Unit) that can fulfil both offensive and defensive roles.
-It is produced at [Industry](Industry) tiles for a cost of 5.
+It is produced at [Industry](Industry) tiles
+for a cost of 15.
 It has a standard movement speed of 3 and a [vision radius](Map#vision) of 4.
 Each tank has 3 hitpoints and fires 1 shot dealing 1 damage.
 

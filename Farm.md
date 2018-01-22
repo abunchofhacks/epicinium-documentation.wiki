@@ -1,5 +1,6 @@
 The Farm tile can surround itself with [Crops](Crops) that generate income.
-The Farm tile can be built by a [Settler](Settler) unit at the cost of 2.
+The Farm tile can be built by a [Settler](Settler) unit
+at the cost of 2.
 Its maximum size is 2 and its [vision radius](Map#vision) is 2.
 Each building of a Farm tile has 3 hitpoints.
 When destroyed, a Farm tile becomes a [Rubble](Rubble) tile.
@@ -16,11 +17,16 @@ During the Autumn growth phase, a Farm tile emits 2 stacks of [Chaos](Chaos).
 
 ## Produce
 
-The Farm tile can [produce](Tile#produce) a [Settler](Settler) unit at the cost of 1.
+The Farm tile can [produce](Tile#produce) a [Settler](Settler) unit
+at the cost of 1.
+The produced Settler unit will always have 1 figure,
+regardless of the current power of the Town tile.
 
-The Farm tile can produce a [Rifleman](Rifleman) unit at the cost of 3.
+The Farm tile can produce a [Rifleman](Rifleman) unit
+at the cost of 10.
 
 ## Cultivate
 
-The Farm tile can [cultivate](Tile#cultivate) all surrounding tiles into [Soil](Soil) tiles at no cost.
+The Farm tile can [cultivate](Tile#cultivate) all surrounding tiles into [Soil](Soil) tiles
+at no cost.
 The Farm tile automatically cultivates when it is built.

@@ -1,12 +1,13 @@
 The Rifleman unit is the bread and butter [unit](Unit) of any army.
-It can be produced at a [City](City) tile or at a [Farm](Farm) for a cost of 3.
+It can be produced at a [City](City) tile or at a [Farm](Farm)
+for a cost of 10.
 Its maximum size is 3,
 its movement speed is 3,
 and it has a [vision radius](Map#vision) of 4.
 Each figure in a Rifleman unit has 2 hitpoints
 and fires 1 shot that deals 1 damage.
 
-Besides being cheap, its main strength lies in its ability to capture tiles.
+The Rifleman unit's main strength lies in its ability to capture tiles.
 
 ## Move
 

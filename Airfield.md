@@ -1,5 +1,6 @@
 The Airfield tile allows for the creation of the mighty [Zeppelin](Zeppelin).
-An Airfield tile can be expanded from an [Industry](Industry) tile at the cost of 5.
+An Airfield tile can be expanded from an [Industry](Industry) tile
+at the cost of 5.
 Its maximum size is 1 and its [vision radius](Map#vision) is 2.
 Each building of an Airfield tile has 3 hitpoints.
 When destroyed, an Airfield tile becomes a [Rubble](Rubble) tile
@@ -14,5 +15,6 @@ During the Autumn growth phase, an Airfield tile emits 2 stacks of [Chaos](Chaos
 
 ## Produce
 
-The Airfield tile can [produce](Tile#produce) a [Zeppelin](Zeppelin) unit at the cost of 20.
+The Airfield tile can [produce](Tile#produce) a [Zeppelin](Zeppelin) unit
+at the cost of 20.
 
