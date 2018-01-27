@@ -8,6 +8,7 @@ Tiles can be given
 [Produce](Tile#produce),
 [Expand](Tile#expand),
 [Upgrade](Tile#upgrade)
+[Cultivate](Tile#cultivate)
 and [Stop](Tile#stop) orders.
 Units can be given
 [Move](Unit#move),

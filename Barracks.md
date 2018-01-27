@@ -10,7 +10,7 @@ if its [surroundings](Map) are sufficiently populated;
 the number of [City](City) tiles
 must be greater than its current power.
 
-During the Autumn growth phase, a Barracks tile emits 2 stacks of [Chaos](Chaos).
+During the Autumn growth phase, a Barracks tile emits 1 [Chaos](Chaos).
 
 ## Produce
 

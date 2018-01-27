@@ -14,11 +14,10 @@ if its [surroundings](Map) are sufficiently populated;
 the number of [City](City) tiles
 must be greater than its current power.
 
-During the Autumn growth phase, an Industry tile emits 25 stacks of [Chaos](Chaos),
+During the Autumn growth phase, an Industry tile emits 5 [Chaos](Chaos),
 significantly more than other populated tiles.
 Additionally, the Industry tile also reduces the [humidity](Humidity)
-of its own space and surrounding spaces by 10 percent point per [Weather phase](Weather),
-but not below 35 percent.
+of its own space and surrounding spaces by 1 each [Weather phase](Weather).
 
 ## Produce
 

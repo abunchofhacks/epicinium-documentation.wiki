@@ -14,7 +14,7 @@ that are not covered by [snow](Snow),
 plus half the number of Water tiles, [Crops](Crops) tiles and snowed tiles,
 must be greater than its current power.
 
-During the Autumn growth phase, a Town tile emits 2 stacks of [Chaos](Chaos).
+During the Autumn growth phase, a Town tile emits 1 [Chaos](Chaos).
 
 ## Produce
 

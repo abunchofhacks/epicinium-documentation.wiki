@@ -1,7 +1,10 @@
 Each [space](Map) can have a Firestorm marker.
 
-Firestorm occurs when the [temperature](Temperature) in a space
-rises to 70 degrees or more.
+Firestorm occurs in [Summer](Time)
+on a random selection of spaces
+equal to [8%](Chaos#coverage) of the map
+for every 20% of the map that is covered by [chaos](Chaos),
+avoiding [populated](Tile) tiles if possible.
 
 In the [Decay phase](Decay),
 Firestorm deals 3 shots of 1 damage

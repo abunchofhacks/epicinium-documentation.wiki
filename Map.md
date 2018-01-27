@@ -8,7 +8,7 @@ and up to one air unit.
 At any given time during the [action phase](Action),
 one unit can be the active unit;
 this unit can occupy a third unit slot on some space.
-Every space has a [temperature](Temperature) and a [humidity](Humidity),
+Every space has a number of [humidity](Humidity) counters
 and possibly also
 [Chaos](Chaos) counters,
 stacks of [Gas](Gas),

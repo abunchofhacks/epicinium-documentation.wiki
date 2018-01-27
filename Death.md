@@ -1,11 +1,9 @@
 Each [space](Map) can have a Death marker.
 
-Death occurs when the [temperature](Temperature) in a space
-rises to 100 degrees or more
-or
-drops to -50 degrees or less,
-or when the relative [humidity](Humidity)
-drops to 0 percent.
+Once [100%](Chaos#coverage) of the map is covered by [chaos](Chaos),
+Death is placed at random on a number of populated tiles
+equal to 1% of the map.
+Death stays on those spaces until the end of the game.
 
 In the [Decay phase](Decay),
 if a Death marker is present on a space,

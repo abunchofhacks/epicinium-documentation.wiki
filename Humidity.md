@@ -1,26 +1,30 @@
-Each [space](Map) has a relative humidity level
-between 0 and 100 percent
-that affects the changes in weather on that space
+Each [space](Map) has
+between 0 and 4
+humidity counters.
+Whether a space has at least 1 humidity counter
+affects the changes in weather on that space
 during the [Weather phase](Weather).
 
-Spaces with a humidity of 50 percent or more
-and a [temperature](Temperature) between 10 and 30 degrees
+Spaces with at least 1 humidity counter
+and without [snow](Snow)
 support the growth of [Crops](Crops) from [Soil](Soil)
 and of [Forests](Forest) from [Grass](Grass).
 
-Grass tiles in spaces with a humidity of less than 40 percent
+Grass tiles in spaces without humidity
 become Dirt.
-Crops tiles in spaces with a humidity of less than 40 percent
+Crops tiles in spaces without humidity
 become Soil.
-Dirt tiles in spaces with a humidity of less than 30 percent
-become [Desert](Desert).
-Spaces with a humidity of less than 20 percent
-suffer from [Bonedrought](Bonedrought).
-A relative humidity of 0 percent causes [Death](Death).
+Dirt and Soil tiles in spaces without humidity
+become [Desert](Desert)
+if at least 20 percent of the map is covered with [Chaos](Chaos).
+Desert tiles without humidity
+suffer from [Bonedrought](Bonedrought)
+if at least 40 percent of the map is covered with Chaos.
 
-Spaces with a temperature of 50 degrees or above
+For every 20 percent of the map that is covered with Chaos,
+8 percent of the map
 suffer from [aridification](Weather#aridification),
 which causes the humidity to drop.
 
-In autumn,
+In Autumn,
 [Industry](Industry) tiles cause surrounding spaces to lose humidity.

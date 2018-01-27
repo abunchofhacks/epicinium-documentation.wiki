@@ -3,4 +3,4 @@ The Rubble tile itself is indestructible and cannot be built upon.
 
 The Rubble tile is harmful to the growth of nearby [City](City), [Town](Town)  and [Farm](Farm) tiles.
 
-During the Autumn growth phase, a Rubble tile emits 2 stacks of [Chaos](Chaos).
+During the Autumn growth phase, a Rubble tile emits 1 [Chaos](Chaos).

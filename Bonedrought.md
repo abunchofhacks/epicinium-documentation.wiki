@@ -1,7 +1,8 @@
 Each [space](Map) can have a Bonedrought marker.
 
-Bonedrought occurs when the [humidity](Humidity) in a space
-drops below 20 percent.
+Bonedrought occurs
+on [Desert](Desert) tiles
+if at least [40%](Chaos#coverage) of the map is covered by [chaos](Chaos).
 
 If Bonedrought is present on a space,
 it lowers the hitpoints of [tiles](Tile) and ground [units](Unit)

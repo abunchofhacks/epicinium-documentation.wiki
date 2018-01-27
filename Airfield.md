@@ -11,7 +11,7 @@ if its [surroundings](Map) are sufficiently industrious;
 the number of [Industry](Industry) tiles
 must be greater than its current power.
 
-During the Autumn growth phase, an Airfield tile emits 2 stacks of [Chaos](Chaos).
+During the Autumn growth phase, an Airfield tile emits 1 [Chaos](Chaos).
 
 ## Produce
 

@@ -7,7 +7,8 @@ each consisting of the following *phases*:
 
 Every two rounds form a *season*.
 At the start of a season is a Weather phase where
-the temperature and humidity or every [space](Map) changes,
+every space can lose or gain [humidity](Humidity), [chaos](Chaos)
+and weather markers such as [snow](Snow) or [frostbite](Frostbite),
 which can cause the [tile](Tile) on that space to change.
 This is followed by a planning phase where players decide what orders to give their tiles and [units](Unit).
 These orders are executed in the action phase.

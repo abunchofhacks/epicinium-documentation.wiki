@@ -1,11 +1,12 @@
 Each [space](Map) can have a Snow marker.
 
-Snow occurs when the [temperature](Temperature) in a space
-drops to 0 degrees or less
-and the relative [humidity](Humidity) is 50 percent or more.
+Snow occurs in [Winter](Time)
+when a space has [humidity](Humidity).
 
 Snow slows the [movement speed](Unit#move) of ground units by 1.
-This effect does not stack.
+This effect does not stack;
+a unit with a movement speed of 3 can move 2 spaces
+even if both its starting space and all spaces it moves to have snow.
 
 At [night](Night),
 a [City](City), [Town](Town) or [Farm](Farm) tile
