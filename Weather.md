@@ -65,7 +65,7 @@ Only one effect can take place in each space.
 In spaces without humidity,
 [Grass](Grass) tiles become [Dirt](Dirt) and
 [Crops](Crops) tiles become [Soil](Soil);
-if at least 40% of the map is covered by chaos,
+if at least 20% of the map is covered by chaos,
 Dirt and Soil tiles become [Desert](Desert).
 Soil tiles in spaces
 with humidity
