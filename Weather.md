@@ -6,6 +6,7 @@ For every [20%](Chaos#coverage) of the map that is covered by chaos,
 a random selection of 8% of the map
 suffers from Aridification.
 For each of those spaces,
+and for all surrounding spaces,
 the [humidity](Humidity)
 drops by 1.
 
@@ -41,21 +42,27 @@ no more Choas counters are generated.
 ### Weather markers
 
 Then, spaces gain or lose markers depending on humidity and chaos.
-[Snow](Snow) occurs in Winter if a space has humidity.
+[Snow](Snow) occurs in Winter if a space has 1 or more humidity
+and in other seasons when a space has 4 humidity.
 [Frostbite](Frostbite) occurs in Winter
 on spaces without buildings or trees on them
 if at least 20% of the map is covered by chaos,
 on spaces with 1 building or tree on them
 if at least 40% of the map is covered,
 etcetera.
-[Firestorm](Firestorm) occurs in Summer at random on 8% of the map
-for every 20% of the map that is covered by chaos,
+[Firestorm](Firestorm) occurs in Summer at random on 24% of the map
+for every 40% of the map that is covered by chaos,
 avoiding populated tiles if possible.
-[Bonedrought](Bonedrought) occurs on Desert tiles
-if at least 40% of the map is covered by chaos.
+[Bonedrought](Bonedrought) occurs on [Desert](Desert) tiles
+if at least 60% of the map is covered by chaos.
+Bonedrought also occurs
+on [City](City), [Town](Town), [Farm](Farm),
+[Barracks](Barracks), [Industry](Industry), [Airfield](Airfield)
+and [Rubble](Rubble) tiles
+if at least 80% of the map is covered by chaos.
 Once 100% of the map is covered by chaos,
 [Death](Death) is placed at random on a number of populated tiles
-equal to 1% of the map.
+equal to 2% of the map.
 Death stays on those spaces until the end of the game.
 
 ### Tile transformations

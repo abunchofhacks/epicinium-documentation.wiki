@@ -73,11 +73,13 @@ single body with 1 hitpoint.
 ## Vulnerability
 
 A body's hitpoints can be modified based on the space it is in;
-if the space has a [Frostbite](Frostbite) marker
-or a [Bonedrought](Bonedrought) marker,
+the body's hitpoints are reduced by 1
+if the space has a [Frostbite](Frostbite) marker,
+if the space has a [Bonedrought](Bonedrought) marker,
 or if the space contains [Gas](Gas)
-and the body does not belong to an air unit,
-the body's hitpoints are reduced by 1, but not below 1.
+and the body does not belong to an air unit.
+If multiple modifiers apply, they all reduce the hitpoints by 1.
+Hitpoints are never reduced below 1.
 
 ## Aftermath
 

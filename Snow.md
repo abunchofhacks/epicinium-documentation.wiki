@@ -1,7 +1,8 @@
 Each [space](Map) can have a Snow marker.
 
 Snow occurs in [Winter](Time)
-when a space has [humidity](Humidity).
+when a space has 1 or more [humidity](Humidity)
+and in other seasons when a space has 4 humidity.
 
 Snow slows the [movement speed](Unit#move) of ground units by 1.
 This effect does not stack;
