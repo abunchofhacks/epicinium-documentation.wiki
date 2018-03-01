@@ -2,7 +2,7 @@ Each [space](Map) can have a Death marker.
 
 Once [100%](Chaos#coverage) of the map is covered by [chaos](Chaos),
 Death is placed at random on a number of populated tiles
-equal to 2% of the map.
+equal to 1% of the map.
 Death stays on those spaces until the end of the game.
 
 In the [Decay phase](Decay),

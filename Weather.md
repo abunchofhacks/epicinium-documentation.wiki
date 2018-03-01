@@ -62,7 +62,7 @@ and [Rubble](Rubble) tiles
 if at least 80% of the map is covered by chaos.
 Once 100% of the map is covered by chaos,
 [Death](Death) is placed at random on a number of populated tiles
-equal to 2% of the map.
+equal to 1% of the map.
 Death stays on those spaces until the end of the game.
 
 ### Tile transformations
