@@ -57,6 +57,8 @@ the tile will try again in subsequent turns.
 Some populated tiles can upgrade to become other populated tiles.
 The resulting tile will have one unpowered building,
 regardless of the tile's current size or power.
+Other tiles can upgrade themselves to increase their size;
+this depletes all of the tile's current power.
 
 The tile must have at least one power and cannot be occupied by a ground unit.
 The owner must also have sufficient funds to perform the upgrade.

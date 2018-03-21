@@ -7,7 +7,7 @@ making them more vulnerable to [damage](Damage).
 
 In the [Decay phase](Decay),
 Gas deals 3 shots of 1 damage
-to tiles and ground units
+to ground units
 in an [indiscriminate damage step](Damage#indiscriminate).
 After this damage is dealt, all spaces with Gas lose 1 stack of Gas.
 Spaces that had 2 stacks of Gas cause surrounding spaces

@@ -11,8 +11,12 @@ At [night](Night),
 each Industry tile generates three income per powered building it has.
 An Industry tile will only gain power at night
 if its [surroundings](Map) are sufficiently populated;
-the number of [City](City) tiles
+the total sum of power of surrounding [City](City) tiles
 must be greater than its current power.
+Unlike City tiles,
+Industry tiles do not automatically gain a building
+if they would have more power than their current size;
+instead they must be manually [upgraded](Tile#upgrade).
 
 During the Autumn growth phase, an Industry tile emits 5 [Chaos](Chaos),
 significantly more than other populated tiles.
@@ -28,3 +32,8 @@ at the cost of 15.
 
 The Industry tile can [expand](Tile#expand) an [Airfield](Airfield) tile
 at the cost of 5.
+
+# Upgrade
+
+The Industry tile can [upgrade](Tile#upgrade) itself
+at the cost of 30.

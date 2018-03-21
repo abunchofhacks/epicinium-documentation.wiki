@@ -7,8 +7,12 @@ When destroyed, a Barracks tile becomes a [Rubble](Rubble) tile.
 
 A Barracks tile will only gain power at [night](Night)
 if its [surroundings](Map) are sufficiently populated;
-the number of [City](City) tiles
+the total sum of power of surrounding [City](City) tiles
 must be greater than its current power.
+Unlike City tiles,
+Barracks tiles do not automatically gain a building
+if they would have more power than their current size;
+instead they must be manually [upgraded](Tile#upgrade).
 
 During the Autumn growth phase, a Barracks tile emits 1 [Chaos](Chaos).
 
@@ -19,3 +23,8 @@ at the cost of 10.
 
 The Barracks tile can also produce a [Sapper](Sapper) unit
 at the cost of 10.
+
+# Upgrade
+
+The Barracks tile can [upgrade](Tile#upgrade) itself
+at the cost of 30.

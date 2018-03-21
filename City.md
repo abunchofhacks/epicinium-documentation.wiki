@@ -1,11 +1,11 @@
 The City tile is a key part of any game of Epicinium,
 since losing all your City tiles causes you to [lose the game](Defeat).
 The City tile can be built by a [Settler](Settler) unit
-at the cost of 30.
+at the cost of 20.
 A [Town](Town) tile can be upgraded to a City tile
-at the cost of 30.
+at the cost of 15.
 Its maximum size is 5 and its [vision radius](Map#vision) is 2.
-Each building of a City tile has 3 hitpoints.
+Each building of a City tile has 2 hitpoints.
 When destroyed, a City tile becomes a [Rubble](Rubble) tile.
 
 City tiles generate income at [night](Night).

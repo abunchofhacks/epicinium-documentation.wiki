@@ -23,7 +23,7 @@ if at least 40 percent of the map is covered with Chaos.
 
 For every 20 percent of the map that is covered with Chaos,
 8 percent of the map
-suffer from [aridification](Weather#aridification),
+suffers from [aridification](Weather#aridification),
 which causes the humidity to drop.
 
 In Autumn,

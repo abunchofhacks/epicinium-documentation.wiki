@@ -45,11 +45,8 @@ Then, spaces gain or lose markers depending on humidity and chaos.
 [Snow](Snow) occurs in Winter if a space has 1 or more humidity
 and in other seasons when a space has 4 humidity.
 [Frostbite](Frostbite) occurs in Winter
-on spaces without buildings or trees on them
-if at least 20% of the map is covered by chaos,
-on spaces with 1 building or tree on them
-if at least 40% of the map is covered,
-etcetera.
+on [Grass](Grass), [Dirt](Dirt), [Desert](Desert) and [Rubble](Rubble) tiles
+if at least [20%](Chaos#coverage) of the map is covered by [chaos](Chaos).
 [Firestorm](Firestorm) occurs in Summer at random on 24% of the map
 for every 40% of the map that is covered by chaos,
 avoiding populated tiles if possible.
@@ -72,7 +69,7 @@ Only one effect can take place in each space.
 In spaces without humidity,
 [Grass](Grass) tiles become [Dirt](Dirt) and
 [Crops](Crops) tiles become [Soil](Soil);
-if at least 20% of the map is covered by chaos,
+if at least 40% of the map is covered by chaos,
 Dirt and Soil tiles become [Desert](Desert).
 Soil tiles in spaces
 with humidity

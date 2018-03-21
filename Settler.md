@@ -23,5 +23,5 @@ the Settler unit can settle a Farm.
 For a cost of 5,
 the Settler unit can settle a Town.
 
-For a cost of 30,
+For a cost of 20,
 the Settler unit can settle a City.
