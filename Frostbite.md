@@ -1,7 +1,8 @@
 Each [space](Map) can have a Frostbite marker.
 
 Frostbite occurs in [Winter](Time)
-on [Grass](Grass), [Dirt](Dirt), [Desert](Desert) and [Rubble](Rubble) tiles
+on all [Grass](Grass), [Dirt](Dirt), [Desert](Desert),
+[Rubble](Rubble), [Soil](Soil) and [Crops](Crops) tiles
 if at least [20%](Chaos#coverage) of the map is covered by [chaos](Chaos).
 
 In the [Decay phase](Decay),
