@@ -11,10 +11,10 @@ In the Autumn weather phase,
 
 The effects of global warming depend on
 the amount of the map that is covered by chaos.
-Since the size of the map scales with the number of players
-(an `N`-player map contains between `125N` and `125N+24` spaces),
-this wiki expresses that amount as a percentage.
-The effects worsen whenever the amount reaches another multiple of `25N`,
+Since the sizes of the maps vary,
+this wiki expresses that amount as a percentage
+of the nearest multiple of 125.
+Effects worsen whenever the amount reaches another multiple of `25N`,
 which is 20% of `125N`.
 [Aridification](Weather#aridification)
 and
@@ -24,7 +24,6 @@ which is roughly 8%.
 [Death](Death)
 is placed on `N` randomly selected [populated](Tile) tiles,
 which is roughly 1%.
-
 
 Since two-player maps have 260 spaces,
 the effects of global warming worsen
