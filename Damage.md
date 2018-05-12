@@ -48,6 +48,10 @@ the tile provides 3 collateral bodies with 1 hitpoint each.
 If the target is *bypassing* another unit,
 the bypassed unit supplies a single body
 whose hitpoint value is based on the type of the unit.
+If the target is *bypassing* another unit
+and the tile is a Trenches tile,
+then neither the Trenches nor the bypassed units
+provide any collateral bodies.
 
 ## Indiscriminate
 

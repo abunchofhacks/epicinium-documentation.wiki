@@ -6,6 +6,9 @@ during [indiscriminate damage steps](Damage#indiscriminate) such as those caused
 If a unit moves out of a Trenches tile, it is no longer entrenched
 and therefore the Trenches tile does not offer any protection
 during an attack of opportunity.
+If a unit bypasses an entrenched unit,
+then the Trenches tile does not offer any protection to the bypassing unit,
+whereas the entrenched unit is completely safe.
 The Trenches tile itself is indestructible.
 
 The Trenches tile is harmful to the growth of nearby [City](City), [Town](Town) and [Farm](Farm) tiles.

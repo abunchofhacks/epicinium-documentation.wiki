@@ -30,3 +30,9 @@ the effects of global warming worsen
 for every 50 chaos counters present on the map,
 Aridification and Firestorm affect 20 spaces,
 and Death is placed on 2 new tiles per season.
+
+# News
+
+Every time the effects of global warming worsen,
+a newspaper appears to all players
+that highlights the resulting gameplay changes.
