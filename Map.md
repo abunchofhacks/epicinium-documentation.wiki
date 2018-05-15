@@ -23,12 +23,19 @@ and a [Death](Death) marker.
 Each player can only see the contents of spaces that are
 close to their own tiles and units;
 a space is within a player's *vision* if
-the [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry)
+the [squared Euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance#Squared_Euclidean_distance)
 between it and any tile or unit owned by that player is less than or equal to
 the *vision radius* of that tile or unit.
 
 ### Ranges
 
 Note that all ability ranges and vision radii are expressed in
-[Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry),
+[squared Euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance#Squared_Euclidean_distance),
 not in Euclidean distance.
+
+### Movement Speed
+
+Because units only move
+[orthogonally](https://en.wikipedia.org/wiki/Orthogonality#Gaming),
+movement speeds are expressed in
+[Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry).

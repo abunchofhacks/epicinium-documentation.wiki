@@ -1,9 +1,11 @@
 The Gunner unit is a strong defense-oriented [unit](Unit).
 It is produced at [Barracks](Barracks) tiles
 for a cost of 10.
-Its movement speed is only 2, making it less effective at rushing enemies.
+Its [movement speed](map#movement-speed) is only 2,
+making it less effective at rushing enemies.
 Its [vision radius](Map#vision) is 4.
-Each gunner has 2 hitpoints but fires 3 shots per attack, each dealing 1 damage.
+Each gunner has 2 hitpoints but fires 3 shots per attack,
+each dealing 1 damage.
 
 The high damage potential of the Gunner makes it a very deadly unit,
 but its greatest vulnerability is being attacked before it can fire a single shot.
