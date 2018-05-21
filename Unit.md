@@ -1,4 +1,4 @@
-![Riflemen, Gunners, Sappers, Tanks, a Settler and a Zeppelin](https://i.imgur.com/LPXeozA.png "Riflemen, Gunners, Sappers, Tanks, a Settler and a Zeppelin")
+![Militia, Riflemen, Gunners, Sappers, Tanks, a Settler and a Zeppelin](https://i.imgur.com/XCGmp99.png "Militia, Riflemen, Gunners, Sappers, Tanks, a Settler and a Zeppelin")
 
 A **unit** consists of between 1 and 5 *figures*.
 When a unit attacks, each of its figures will fire;
