@@ -21,5 +21,8 @@ a decay phase.
 
 The game starts in Spring, with a [Setup phase](Setup) instead of the first growth phase.
 
-At the end of every Decay phase, players without [City](City) tiles are [defeated](Defeat).
+At the end of every Decay phase,
+any player who does not control a [City](City) tile
+that is not [occupied](TIle#occupied) by an enemy unit,
+is [defeated](Defeat).
 If all players but one are defeated, the game ends.

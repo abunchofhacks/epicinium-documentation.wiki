@@ -86,3 +86,10 @@ A tile given a stop order will not act on its own during its turn.
 
 Stop orders may be useful if you wish to cancel a previously given order
 without giving it a new produce, expand, upgrade or cultivate order.
+
+## Occupied
+
+Populated tiles that are occupied by enemy [units](Unit)
+cannot execute any orders
+except Stop orders
+and do not gain power or generate income at [night](Night).

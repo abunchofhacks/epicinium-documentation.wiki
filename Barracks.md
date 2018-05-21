@@ -14,6 +14,8 @@ Unlike City tiles,
 Barracks tiles do not automatically gain a building
 if they would have more power than their current size;
 instead they must be manually [upgraded](Tile#upgrade).
+A Barracks tile that is [occupied](TIle#occupied) by an enemy unit
+does not gain power.
 
 During the Autumn growth phase, a Barracks tile emits 1 [Chaos](Chaos).
 

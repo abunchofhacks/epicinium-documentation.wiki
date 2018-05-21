@@ -17,6 +17,8 @@ Unlike City tiles,
 Industry tiles do not automatically gain a building
 if they would have more power than their current size;
 instead they must be manually [upgraded](Tile#upgrade).
+An Industry tile that is [occupied](TIle#occupied) by an enemy unit
+does not generate income and does not gain power.
 
 During the Autumn growth phase, an Industry tile emits 5 [Chaos](Chaos),
 significantly more than other populated tiles.

@@ -1,5 +1,6 @@
 In this [phase](Time),
-populated [tiles](Tile) are active.
+[unoccupied](Tile#occupied) populated [tiles](Tile)
+are active.
 
 Each [City](City), [Town](Town) and [Farm](Farm) tile
 may gain one powered building if the total *niceness* of its
