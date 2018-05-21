@@ -34,12 +34,21 @@ The size of the unit is determined by the power of the tile;
 the unit will consist of one figure for each powered building the tile has.
 Producing a unit lowers the power of the tile by the number of figures created.
 
+The tile must have at least one power.
 When producing a ground unit (or an air unit),
-the tile must have at least one power and cannot already be occupied
+either the tile itself or the target tile must not be occupied
 by a ground unit (by an air unit, respectively).
 The owner must also have sufficient funds to produce the unit.
-If the tile fails to produce a unit for any of these three reasons,
+If the tile fails to produce a unit for any of these reasons,
 the tile will try again in subsequent turns.
+
+When producing a unit on an adjacent tile,
+the produced unit will be created on the producing tile itself
+and then [move](Unit#move) to the target tile if possible,
+[bypassing](Unit#bypass-move) any friendly units on the producing tile.
+The produced unit cannot attack when moving this way,
+but unless it is bypassing a friendly unit
+it may be subject to an [attack of opportunity](Unit#attack-of-opportunity).
 
 ## Expand
 
