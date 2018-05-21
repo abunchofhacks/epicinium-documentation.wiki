@@ -1,8 +1,13 @@
 At the end of the [Decay](Decay) phase,
-any player who does not control a [City](City) tile
-that is not [occupied](TIle#occupied) by an enemy unit,
-is defeated.
-Defeated players cannot give new orders and obtain a [score](Rating) of 0.
-If all players but one are defeated, the game ends.
+players without [City](City)  tiles
+are defeated.
+If each City tile controlled by a player
+is [occupied](Tile#occupied) by an enemy unit,
+that player loses control of those City tiles
+and is also defeated.
+Defeated players lose all old orders and cannot give new orders.
+Once only one player remains undefeated, the game ends
+and that player is awarded a [score](Rating).
+Defeated players receive a score of 0.
 In the rare case that all players are defeated at the end of the Decay phase,
-the game also ends and none of the players receive any score.
+the game also ends and all players receive a score of 0.

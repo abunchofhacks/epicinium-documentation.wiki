@@ -12,7 +12,7 @@ the number of [Grass](Grass) and [Forest](Forest) tiles
 that are not covered by [snow](Snow),
 plus half the number of Water tiles, [Crops](Crops) tiles and snowed tiles,
 must be greater than its current power.
-A Farm tile that is [occupied](TIle#occupied) by an enemy unit
+A Farm tile that is [occupied](Tile#occupied) by an enemy unit
 does not gain power.
 
 During the Autumn growth phase, a Farm tile emits 1 [Chaos](Chaos).

@@ -10,7 +10,7 @@ An Airfield tile will only gain power at night
 if its [surroundings](Map) are sufficiently industrious;
 the number of [Industry](Industry) tiles
 must be greater than its current power.
-An Airfield tile that is [occupied](TIle#occupied) by an enemy unit
+An Airfield tile that is [occupied](Tile#occupied) by an enemy unit
 does not gain power.
 
 During the Autumn growth phase, an Airfield tile emits 1 [Chaos](Chaos).
