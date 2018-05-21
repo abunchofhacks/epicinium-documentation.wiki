@@ -6,4 +6,5 @@ When destroyed, a Forest tile becomes a [Grass](Grass) tile.
 
 Forest tiles offer protection against [global warming](Weather#global-arming).
 
-At the end of the game, each Forest tile is worth 1 point to the winner.
+At the end of the game, each Forest tile is worth
+[1 point](Rating) to the winner.
