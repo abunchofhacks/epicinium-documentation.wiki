@@ -3,16 +3,22 @@ It is produced at [Industry](Industry) tiles
 for a cost of 15.
 It has a standard [movement speed](map#movement-speed) of 3
 and a [vision radius](Map#vision) of 4.
-Each tank has 3 hitpoints and fires 1 shot dealing 1 damage.
+Each tank has 3 hitpoints.
+Unlike other offensive units, it cannot attack
+and must rely on its Shell ability to deal damage.
 
-The one extra hitpoint makes the Tank unit very resilient to attacks from smaller units.
+The one extra hitpoint makes the Tank unit very resilient to
+attacks from smaller units.
 The Tank unit is mechanical and cannot benefit from [Trenches](Trenches) tiles.
 
 ## Move
 
-The Tank unit moves and attacks [as usual](Unit#move).
+The Tank unit can move [as usual](Unit#move) but cannot attack.
+If it would move into an enemy ground unit, it will simply stop moving instead.
+Other units will attack the Tank unit as normal.
 
-After a Tank unit has moved, it deals trample damage to the tile it has moved to.
+After a Tank unit has moved, it deals trample damage to the tile
+it has moved to.
 Each tank fires 1 shot dealing 1 damage.
 This damage is dealt in an [indiscriminate damage step](Damage#indiscriminate)
 involving only the tile.
