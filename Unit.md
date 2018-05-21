@@ -10,6 +10,7 @@ equal to its *hitpoints* in a single [damage step](Damage).
 A unit can continue to perform orders until it loses all its figures.
 
 There are six types of units:
+[Militia](Militia),
 [Rifleman](Rifleman),
 [Gunner](Gunner),
 [Sapper](Sapper),
@@ -68,7 +69,8 @@ Units can only bypass a single unit when performing a bypass attack.
 
 If the bypass attack is followed by a reactive attack,
 the bypassed unit will provide a single figure for that reactive attacks's
-targeted damage step.
+targeted damage step,
+unless the bypasssed unit is [entrenched](Trenches).
 
 ### Attack of Opportunity
 

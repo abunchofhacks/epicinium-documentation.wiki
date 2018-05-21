@@ -22,7 +22,7 @@ at the cost of 1.
 The produced Settler unit will always have 1 figure,
 regardless of the current power of the Town tile.
 
-The Farm tile can produce a [Rifleman](Rifleman) unit
+The Farm tile can produce a [Militia](Militia) unit
 at the cost of 10.
 
 ## Cultivate

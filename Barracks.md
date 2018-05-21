@@ -1,4 +1,5 @@
-The Barracks tile trains the [Gunner](Gunner) and [Sapper](Sapper) units.
+The Barracks tile trains the [Rifleman](Rifleman),
+[Gunner](Gunner) and [Sapper](Sapper) units.
 A Barracks tile can be expanded from a [City](City) tile
 at the cost of 3.
 Its maximum size is 3 and its [vision radius](Map#vision) is 2.
@@ -18,10 +19,13 @@ During the Autumn growth phase, a Barracks tile emits 1 [Chaos](Chaos).
 
 ## Produce
 
-The Barracks tile can [produce](Tile#produce) a [Gunner](Gunner) unit
+The Barracks tile can [produce](Tile#produce) a [Rifleman](Rifleman) unit
+at the cost of 5.
+
+The Barracks tile can produce a [Gunner](Gunner) unit
 at the cost of 10.
 
-The Barracks tile can also produce a [Sapper](Sapper) unit
+The Barracks tile can produce a [Sapper](Sapper) unit
 at the cost of 10.
 
 # Upgrade
