@@ -23,10 +23,6 @@ Each tank fires 1 shot dealing 1 damage.
 This damage is dealt in an [indiscriminate damage step](Damage#indiscriminate)
 involving only the tile.
 
-## Focus
-
-The Tank unit has the [Focus](Unit#focus) ability.
-
 ## Shell
 
 Shell is a damage ability with a range of 1.
