@@ -22,8 +22,8 @@ During the Autumn growth phase, a City tile emits 2 [Chaos](Chaos).
 
 ## Produce
 
-The City tile can [produce](Tile#produce) a [Militia](Militia) unit
-at the cost of 5.
+The City tile can [produce](Tile#produce) a [Rifleman](Rifleman) unit
+at the cost of 10.
 
 The City tile can produce a [Settler](Settler) unit
 at the cost of 1.
