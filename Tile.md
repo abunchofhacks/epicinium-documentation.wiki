@@ -1,8 +1,14 @@
 A **tile** occupies a space on the [map](Map).
-Some tiles consist of between 1 and 5 *figures*.
-These figures can take damage and be killed during [indiscriminate damage steps](Damage#indiscriminate).
-When a tile is involved in a damage step and has no figures at the end,
+A tile can have some number of buildings, trees or mountains on it,
+that can be lost when they take damage in a [damage step](Damage).
+When a tile loses all of its buildings or trees,
 it is destroyed and becomes a different type of tile.
+
+Populated tiles have a certain amount of *power*,
+which is the number of buildings on the tile
+that have lights on.
+Power is spent when executing an order such as producing a unit.
+A tile may gain power at [night](Night) based on its surroundings.
 
 There are nine types of neutral tiles:
 [Grass](Grass),
