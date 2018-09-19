@@ -1,0 +1,1 @@
+*See [Mountain](Mountain#ridge).*
