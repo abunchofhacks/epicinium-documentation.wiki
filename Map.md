@@ -8,7 +8,7 @@ and up to one air unit.
 At any given time during the [action phase](Action),
 one unit can be the *active* unit;
 this unit can occupy a third unit slot on some space.
-Every space has a [humidity](Humidity) value
+Every space has a [Humidity](Humidity) value
 and can also be affected by
 [Gas](Gas),
 [Snow](Snow),

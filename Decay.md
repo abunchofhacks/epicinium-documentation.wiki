@@ -16,5 +16,5 @@ in a separate indiscriminate damage step.
 Afterwards, all spaces that have Gas lose 1 Gas.
 Spaces that had 2 Gas
 cause surrounding spaces to gain up to 1 Gas.
-The [humidity](Humidity) of spaces that still have Gas
+The [Humidity](Humidity) of spaces that still have Gas
 drops by 1.

@@ -22,7 +22,7 @@ does not generate income and does not gain power.
 
 During the Autumn growth phase, an Industry tile emits 5 [Chaos](Chaos),
 significantly more than other populated tiles.
-Additionally, the Industry tile also reduces the [humidity](Humidity)
+Additionally, the Industry tile also reduces the [Humidity](Humidity)
 of its own space and surrounding spaces by 1 each [Weather phase](Weather).
 
 ## Produce

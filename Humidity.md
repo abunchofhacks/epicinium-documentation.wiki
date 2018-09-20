@@ -1,11 +1,11 @@
 Each [space](Map) has
 between 0 and 4
-humidity counters.
-Whether a space has at least 1 humidity counter
+Humidity.
+Whether a space has at least 1 Humidity
 affects the changes in weather on that space
 during the [Weather phase](Weather).
 
-Spaces with at least 1 humidity counter
+Spaces with at least 1 Humidity
 and without [snow](Snow)
 support the growth of [Crops](Crops) from [Soil](Soil)
 and of [Forests](Forest) from [Grass](Grass).

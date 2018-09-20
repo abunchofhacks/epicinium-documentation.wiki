@@ -7,7 +7,7 @@ a random selection of 8% of the map
 suffers from Aridification.
 For each of those spaces,
 and for all surrounding spaces,
-the [humidity](Humidity)
+the [Humidity](Humidity)
 drops by 1.
 
 In Autumn,
@@ -42,8 +42,8 @@ no more Choas counters are generated.
 ### Weather effects
 
 Then, spaces gain or lose weather effects depending on humidity and chaos.
-[Snow](Snow) occurs in Winter if a space has 1 or more humidity
-and in other seasons when a space has 4 humidity.
+[Snow](Snow) occurs in Winter if a space has 1 or more Humidity
+and in other seasons when a space has 4 Humidity.
 [Frostbite](Frostbite) occurs in Winter
 on all [Grass](Grass), [Dirt](Dirt), [Desert](Desert),
 [Rubble](Rubble), [Soil](Soil) and [Crops](Crops) tiles

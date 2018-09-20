@@ -12,7 +12,7 @@ in an [indiscriminate damage step](Damage#indiscriminate).
 After this damage is dealt, all spaces with Gas lose 1 Gas.
 Spaces that had 2 Gas cause surrounding spaces
 to have gain up to 1 Gas.
-The [humidity](Humidity) of spaces that still have Gas
+The [Humidity](Humidity) of spaces that still have Gas
 drops by 1.
 
 Gas can be dropped by [Zeppelin](Zeppelin) units.

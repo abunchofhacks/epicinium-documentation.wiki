@@ -5,7 +5,7 @@ each player receives control over their starting
 [tiles](Tile) and [units](Unit).
 
 First, every player gets to see what tile each space contains,
-as well as how many [Humidity](Humidity) counters are on each tile.
+as well as how much [Humidity](Humidity) each tile has.
 Spaces start without any [Chaos](Chaos) counters on them.
 If the space is within the [vision](Map#vision) of that player,
 they also get to see any units that occupy that space.

@@ -7,13 +7,13 @@ each consisting of the following *phases*:
 
 Every two rounds form a *season*.
 At the start of a season is a Weather phase where
-every space can lose or gain [humidity](Humidity), [chaos](Chaos)
-and weather effects such as [snow](Snow) or [frostbite](Frostbite),
+every space can lose or gain [Humidity](Humidity), [Chaos](Chaos)
+and weather effects such as [Snow](Snow) or [Frostbite](Frostbite),
 which can cause the [tile](Tile) on that space to change.
 This is followed by a planning phase where players decide what orders to give their tiles and [units](Unit).
 These orders are executed in the action phase.
 In the decay phase,
-[Gas](gas), [frostbite](Frostbite) and [firestorm](Firestorm) wreak havoc.
+[Gas](gas), [Frostbite](Frostbite) and [Firestorm](Firestorm) wreak havoc.
 The second round of each season begins with a Night phase,
 where populated tiles gain power and generate income.
 Then that round continues with a planning phase, an action phase and
