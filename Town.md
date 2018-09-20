@@ -10,7 +10,7 @@ Like [City](City) tiles,
 a Town tile will only gain power at night
 if its [surroundings](Map) are sufficiently natural;
 the number of [Grass](Grass) and [Forest](Forest) tiles
-that are not covered by [snow](Snow),
+that are not covered by [Snow](Snow),
 plus half the number of Water tiles, [Crops](Crops) tiles and snowed tiles,
 must be greater than its current power.
 A Town tile that is [occupied](Tile#occupied) by an enemy unit

@@ -26,7 +26,7 @@ Non-mechanical ground units standing on a Trenches tile become entrenched.
 If a unit is [attacked](Damage#targeted) while it is entrenched,
 the Trenches tile provides 3 *miss chances*, absorbing up to three shots.
 Note that being entrenched does not offer any protection
-during [indiscriminate damage steps](Damage#indiscriminate) such as those caused by bombardments or [gas](Gas).
+during [indiscriminate damage steps](Damage#indiscriminate) such as those caused by bombardments or [Gas](Gas).
 If a unit moves out of a Trenches tile, it is no longer entrenched
 and therefore the Trenches tile does not offer any protection
 during an attack of opportunity.

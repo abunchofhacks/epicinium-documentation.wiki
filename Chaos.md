@@ -1,5 +1,5 @@
 Each [space](Map) can gain a Chaos counter during the game.
-The total number of chaos counters on the map
+The total number of Chaos counters on the map
 affects the changes in weather
 during the [Weather phase](Weather).
 
@@ -10,7 +10,7 @@ In the Autumn weather phase,
 # Coverage
 
 The effects of global warming depend on
-the amount of the map that is covered by chaos.
+the amount of the map that is covered by Chaos.
 Since the sizes of the maps vary,
 this wiki expresses that amount as a percentage
 of the nearest multiple of 125.
@@ -27,7 +27,7 @@ which is roughly 1%.
 
 Since two-player maps have 260 spaces,
 the effects of global warming worsen
-for every 50 chaos counters present on the map,
+for every 50 Chaos counters present on the map,
 Aridification and Firestorm affect 20 spaces,
 and Death is placed on 2 new tiles per season.
 

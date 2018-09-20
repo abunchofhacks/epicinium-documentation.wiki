@@ -13,7 +13,7 @@ which can cause the [tile](Tile) on that space to change.
 This is followed by a planning phase where players decide what orders to give their tiles and [units](Unit).
 These orders are executed in the action phase.
 In the decay phase,
-[Gas](gas), [Frostbite](Frostbite) and [Firestorm](Firestorm) wreak havoc.
+[Gas](Gas), [Frostbite](Frostbite) and [Firestorm](Firestorm) wreak havoc.
 The second round of each season begins with a Night phase,
 where populated tiles gain power and generate income.
 Then that round continues with a planning phase, an action phase and

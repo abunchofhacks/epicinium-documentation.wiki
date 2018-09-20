@@ -3,7 +3,7 @@ Each [space](Map) can be affected by Firestorm.
 Firestorm occurs in [Summer](Time)
 on a random selection of spaces
 equal to [24%](Chaos#coverage) of the map
-for every 40% of the map that is covered by [chaos](Chaos),
+for every 40% of the map that is covered by [Chaos](Chaos),
 avoiding [populated](Tile) tiles if possible.
 
 In the [Decay phase](Decay),
