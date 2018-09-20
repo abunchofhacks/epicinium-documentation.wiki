@@ -78,9 +78,9 @@ single body with 1 hitpoint.
 
 A body's hitpoints can be modified based on the space it is in;
 the body's hitpoints are reduced by 1
-if the space has a [Frostbite](Frostbite) marker,
-if the space has a [Bonedrought](Bonedrought) marker,
-or if the space contains [Gas](Gas)
+if the space is affected by [Frostbite](Frostbite),
+[Bonedrought](Bonedrought),
+or [Gas](Gas)
 and the body does not belong to an air unit.
 If multiple modifiers apply, they all reduce the hitpoints by 1.
 Hitpoints are never reduced below 1.

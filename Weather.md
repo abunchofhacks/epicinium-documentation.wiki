@@ -39,9 +39,9 @@ when a Chaos counter would be put on a space that already has Chaos.
 Once every space has a Chaos counter,
 no more Choas counters are generated.
 
-### Weather markers
+### Weather effects
 
-Then, spaces gain or lose markers depending on humidity and chaos.
+Then, spaces gain or lose weather effects depending on humidity and chaos.
 [Snow](Snow) occurs in Winter if a space has 1 or more humidity
 and in other seasons when a space has 4 humidity.
 [Frostbite](Frostbite) occurs in Winter

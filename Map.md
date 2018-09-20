@@ -6,17 +6,17 @@ vertically or diagonally.
 Every space contains a [tile](Tile), up to one ground [unit](Unit)
 and up to one air unit.
 At any given time during the [action phase](Action),
-one unit can be the active unit;
+one unit can be the *active* unit;
 this unit can occupy a third unit slot on some space.
-Every space has a number of [humidity](Humidity) counters
-and possibly also
-[Chaos](Chaos) counters,
+Every space has a [humidity](Humidity) value
+and can also be affected by
 [Gas](Gas),
-a [Snow](Snow) marker,
-a [Frostbite](Frostbite) marker,
-a [Firestorm](Firestorm) marker,
-a [Bonedrought](Bonedrought) marker
-and a [Death](Death) marker.
+[Snow](Snow),
+[Frostbite](Frostbite),
+[Firestorm](Firestorm),
+[Bonedrought](Bonedrought)
+and [Death](Death).
+Every space can also contain a [Chaos] counter.
 
 ### Vision
 

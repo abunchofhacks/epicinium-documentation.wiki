@@ -1,4 +1,4 @@
-Each [space](Map) can have a Firestorm marker.
+Each [space](Map) can be affected by Firestorm.
 
 Firestorm occurs in [Summer](Time)
 on a random selection of spaces

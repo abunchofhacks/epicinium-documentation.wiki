@@ -1,4 +1,4 @@
-Each [space](Map) can have a Frostbite marker.
+Each [space](Map) can be affected by Frostbite.
 
 Frostbite occurs in [Winter](Time)
 on all [Grass](Grass), [Dirt](Dirt), [Desert](Desert),

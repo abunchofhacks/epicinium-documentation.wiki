@@ -34,7 +34,8 @@ generates income for each of its powered buildings
 and every [Crops](Crops) tile is consumed for income.
 
 Lastly,
-spaces may gain or lose [Weather markers](Weather#weather-markers)
+spaces may gain or lose [weather effects](Weather#weather-effects)
 such as [Frostbite](Frostbite)
 due to tile changes that happened in the [Action phase](Action),
-and randomized markers such as [Firestorm](Firestorm) are redistributed.
+and randomized weather effects such as [Firestorm](Firestorm)
+are redistributed.

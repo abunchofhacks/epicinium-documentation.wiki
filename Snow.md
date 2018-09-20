@@ -1,4 +1,4 @@
-Each [space](Map) can have a Snow marker.
+Each [space](Map) can be affected by Snow.
 
 Snow occurs in [Winter](Time)
 when a space has 1 or more [humidity](Humidity)

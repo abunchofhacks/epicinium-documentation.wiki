@@ -1,4 +1,4 @@
-Each [space](Map) can have a Bonedrought marker.
+Each [space](Map) can be affected by Bonedrought.
 
 Bonedrought occurs
 on [Desert](Desert) tiles
