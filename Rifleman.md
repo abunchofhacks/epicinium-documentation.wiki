@@ -26,6 +26,6 @@ The Rifleman unit has the [Focus](Unit#focus) ability.
 The Rifleman unit is the only unit that can capture tiles,
 which makes it very useful in non-destructive strategies.
 A Rifleman unit with a single figure can capture any tile regardless of
-the number of powered stacks that tile has.
+the number of powered buildings that tile has.
 The Rifleman unit can capture all player-controlled tiles,
 including [Soil](Soil) and [Crops](Crops) tiles.

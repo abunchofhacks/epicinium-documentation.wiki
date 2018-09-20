@@ -11,7 +11,7 @@ this unit can occupy a third unit slot on some space.
 Every space has a number of [humidity](Humidity) counters
 and possibly also
 [Chaos](Chaos) counters,
-stacks of [Gas](Gas),
+[Gas](Gas),
 a [Snow](Snow) marker,
 a [Frostbite](Frostbite) marker,
 a [Firestorm](Firestorm) marker,

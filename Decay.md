@@ -8,13 +8,13 @@ If the space has a [Firestorm](Firestorm) marker,
 the Firestorm deals 3 shots of 2 damage each
 to the tile and any ground and air units in that space
 in an [indiscriminate damage step](Damage#indiscriminate).
-If the space has at least 1 stack of [Gas](Gas),
+If the space has at least 1 [Gas](Gas),
 the Gas deals 3 shots of 1 damage
 to any ground unit in that space
 in a separate indiscriminate damage step.
 
-Afterwards, all spaces that have Gas lose one stack.
-Spaces that had 2 stacks of Gas
-cause surrounding spaces to have at least 1 stack of Gas.
+Afterwards, all spaces that have Gas lose 1 Gas.
+Spaces that had 2 Gas
+cause surrounding spaces to gain up to 1 Gas.
 The [humidity](Humidity) of spaces that still have Gas
 drops by 1.

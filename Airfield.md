@@ -4,7 +4,7 @@ at the cost of 5.
 Its maximum size is 1 and its [vision radius](Map#vision) is 2.
 Each building of an Airfield tile has 3 hitpoints.
 When destroyed, an Airfield tile becomes a [Rubble](Rubble) tile
-and emits 1 stack of [Gas](Gas).
+and emits 1 [Gas](Gas).
 
 An Airfield tile will only gain power at night
 if its [surroundings](Map) are sufficiently industrious;

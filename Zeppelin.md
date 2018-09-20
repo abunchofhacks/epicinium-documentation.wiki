@@ -16,9 +16,9 @@ an enemy air unit, it will crash into it, killing both units instantly.
 
 ## Drop gas
 
-The Zeppelin unit can drop 2 stacks of [gas](Gas) onto the space below it.
+The Zeppelin unit can drop 2 [Gas](Gas) onto the space below it.
 This ability does no immediate damage.
 
 ### Leak gas
 
-In addition, the Zeppelin unit will emit 1 stack of gas when it is killed.
+In addition, the Zeppelin unit will emit 1 Gas when it is killed.

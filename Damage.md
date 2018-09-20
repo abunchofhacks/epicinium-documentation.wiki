@@ -102,4 +102,4 @@ Grass, [Soil](Soil) and [Crops](Crops) tiles become [Dirt](Dirt) tiles,
 and [City](City) tiles and other populated tiles
 become [Rubble](Rubble) tiles.
 When certain units and tiles are destroyed,
-they cause the space they are in to gain a stack of Gas, up to 1.
+they cause the space they are in to gain up to 1 Gas.

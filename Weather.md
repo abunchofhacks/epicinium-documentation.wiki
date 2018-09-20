@@ -81,5 +81,5 @@ Grass tiles in spaces
 with humidity
 and without snow
 have a 50% chance
-to transform into Forest tiles with one stack;
-Forest tiles in such spaces have a 50% chance to gain a stack.
+to transform into Forest tiles with one tree;
+Forest tiles in such spaces have a 50% chance to gain a tree.

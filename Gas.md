@@ -1,4 +1,4 @@
-Each [space](Map) can contain up to 2 stacks of Gas.
+Each [space](Map) can contain up to 2 Gas.
 
 If Gas is present on a space,
 it lowers the hitpoints of [tiles](Tile) and ground [units](Unit)
@@ -9,9 +9,9 @@ In the [Decay phase](Decay),
 Gas deals 3 shots of 1 damage
 to ground units
 in an [indiscriminate damage step](Damage#indiscriminate).
-After this damage is dealt, all spaces with Gas lose 1 stack of Gas.
-Spaces that had 2 stacks of Gas cause surrounding spaces
-to have at least 1 stack.
+After this damage is dealt, all spaces with Gas lose 1 Gas.
+Spaces that had 2 Gas cause surrounding spaces
+to have gain up to 1 Gas.
 The [humidity](Humidity) of spaces that still have Gas
 drops by 1.
 
