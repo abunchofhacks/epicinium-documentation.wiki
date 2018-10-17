@@ -22,6 +22,8 @@ The Gunner unit has the [Focus](Unit#focus) ability.
 
 In order to improve their survivability, the Gunner unit can dig trenches,
 shaping a [Grass](Grass), [Dirt](Dirt), [Forest](Forest), [Soil](Soil) or [Crops](Crops) tile into a [Trenches](Trenches) tile.
+This also removes any [Frostbite](Frostbite) present on the tile.
+
 Non-mechanical ground units standing on a Trenches tile become entrenched.
 If a unit is [attacked](Damage#targeted) while it is entrenched,
 the Trenches tile provides 3 *miss chances*, absorbing up to three shots.

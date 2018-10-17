@@ -17,6 +17,7 @@ it is extremely susceptible to [attacks of opportunity](Unit#attack-of-opportuni
 
 The Settler unit can settle on a [Grass](Grass), [Dirt](Dirt), [Forest](Forest), [Soil](Soil) or [Crops](Crops) tile,
 replacing that tile and itself with a new tile with 1 building.
+This also removes any [Frostbite](Frostbite) or [Firestorm](Firestorm) present on the tile.
 
 For a cost of 2,
 the Settler unit can settle a Farm.

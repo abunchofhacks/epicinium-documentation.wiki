@@ -48,9 +48,11 @@ and in other seasons when a space has 4 Humidity.
 on all [Grass](Grass), [Dirt](Dirt), [Desert](Desert),
 [Rubble](Rubble), [Soil](Soil) and [Crops](Crops) tiles
 if at least [20%](Chaos#coverage) of the map is covered by Chaos.
-[Firestorm](Firestorm) occurs in Summer at random on 24% of the map
+[Firestorm](Firestorm) occurs in Summer at random on 4% of the map
 for every 40% of the map that is covered by Chaos,
-avoiding populated tiles if possible.
+prefering [Grass](Grass), [Forest](Forest),
+[Soil](Soil), [Crops](Crops) and [Trenches](Trenches) tiles
+and avoiding other tiles if possible.
 [Bonedrought](Bonedrought) occurs on [Desert](Desert) tiles
 if at least 60% of the map is covered by Chaos.
 Bonedrought also occurs

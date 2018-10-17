@@ -2,9 +2,11 @@ Each [space](Map) can be affected by Firestorm.
 
 Firestorm occurs in [Summer](Time)
 on a random selection of spaces
-equal to [24%](Chaos#coverage) of the map
+equal to [4%](Chaos#coverage) of the map
 for every 40% of the map that is covered by [Chaos](Chaos),
-avoiding [populated](Tile) tiles if possible.
+prefering [Grass](Grass), [Forest](Forest),
+[Soil](Soil), [Crops](Crops) and [Trenches](Trenches) tiles
+and avoiding other tiles if possible.
 
 In the [Decay phase](Decay),
 Firestorm deals 3 shots of 1 damage

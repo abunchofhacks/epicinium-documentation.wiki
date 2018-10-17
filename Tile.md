@@ -67,6 +67,8 @@ The owner must also have sufficient funds to perform the expansion.
 If the expansion fails for any of these three reasons,
 the tile will try again in subsequent turns.
 
+When a tile is built this way, any [Frostbite](Frostbite) or [Firestorm](Firestorm) present on that tile is removed.
+
 ## Upgrade
 
 Some populated tiles can upgrade to become other populated tiles.
@@ -79,6 +81,8 @@ The tile must have at least one power and cannot be occupied by a ground unit.
 The owner must also have sufficient funds to perform the upgrade.
 If the upgrade fails for any of these three reasons,
 the tile will try again in subsequent turns.
+
+When the tile is upgraded this way, any [Frostbite](Frostbite) or [Firestorm](Firestorm) present on that tile is removed.
 
 ## Cultivate
 
