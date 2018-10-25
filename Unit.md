@@ -9,7 +9,7 @@ and a figure is only killed when it takes an amount of damage
 equal to its *hitpoints* in a single [damage step](Damage).
 A unit can continue to perform orders until it loses all its figures.
 
-There are six types of units:
+There are seven types of units:
 [Militia](Militia),
 [Rifleman](Rifleman),
 [Gunner](Gunner),
