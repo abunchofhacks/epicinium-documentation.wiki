@@ -92,7 +92,6 @@ If a unit has been given a Focus order targeting a space
 and that space contains an enemy ground unit,
 it will start a **focussed attack** on that unit.
 If the targeted space is empty, the unit will not move.
-Either way, the unit will keep its Focus order indefinitely.
 
 ### Focussed Attack
 
@@ -105,10 +104,38 @@ with the focussed unit as its sole target.
 If the focussed unit survives and can attack,
 it will perform a reactive attack on the unit that started the focussed attack.
 
+## Lockdown
+
+The [Gunner](Gunner) unit has the Lockdown ability.
+If a unit has been given a Lockdown order targeting a space
+and that space contains an enemy ground unit,
+it will perform an *active attack* on that unit.
+Either way, the Gunner unit will remain in **lockdown mode** on that space
+for the remainder of the action phase.
+
+### Lockdown mode
+
+When a moving unit enters a space targeted by a unit in lockdown mode,
+all hostile units in lockdown mode targeting that space fire upon it
+in a single targeted damage step,
+with the moving unit as its sole target.
+
+If the moving unit survives,
+it ends its turn immediately without retaliating.
+
+## Capture
+
+Certain units can capture enemy tiles,
+which is very useful in non-destructive strategies.
+A unit with a single figure can immediately capture any tile regardless of
+the number of buildings that tile has.
+All player-owned tiles can be captured,
+including [Soil](Soil) and [Crops](Crops) tiles.
+
 ## Stop
 
 All units can be given a Stop order.
 A unit that is given the Stop order will not act on its own during its turn,
 but will still take part in reactive attacks, focussed attacks and attacks of opportunity as normal.
 
-Stop orders may be useful if you wish to cancel a previously given move or focus order without giving it a new move or focus order.
+Stop orders may be useful if you wish to cancel a previously given move order.

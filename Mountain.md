@@ -4,7 +4,7 @@ that can be part of an [indiscriminate damage step](Damage#indiscriminate).
 
 When generating the [map](Map), spaces in close proximity to a Mountain tile have increased [Humidity](Humidity).
 
-Unlike the [Water](Water) tile, the Mountain tile does not help nearby [City](City), [Town](Town) and [Farm](Farm) tiles grow.
+Unlike the [Water](Water) tile, the Mountain tile does not help nearby [City](City), [Town](Town), [Farm](Farm) and [Outpost](Outpost) tiles grow.
 
 ## Ridge
 

@@ -1,6 +1,6 @@
 The Sapper unit is a long-ranged siege [unit](Unit).
 It is produced at the [Barracks](Barracks) tile
-for a cost of 10.
+for a cost of 15.
 Its [movement speed](map#movement-speed) is 3
 and it has a [vision radius](Map#vision) of 4.
 Each sapper only has 1 hitpoint and fires 1 shot dealing 1 damage.
@@ -14,6 +14,10 @@ The Sapper unit moves and attacks [as usual](Unit#move).
 ## Focus
 
 The Sapper unit has the [Focus](Unit#focus) ability.
+
+## Capture
+
+The Sapper unit can [Capture](Unit#capture) enemy tiles.
 
 ## Bombard
 

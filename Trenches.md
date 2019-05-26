@@ -11,8 +11,8 @@ then the Trenches tile does not offer any protection to the bypassing unit,
 whereas the entrenched unit is completely safe.
 The Trenches tile itself is indestructible.
 
-Trenches can be dug by the [Gunner](Gunner) unit. This also protects the unit from [Frostbite](Frostbite).
+Trenches can be dug by the [Rifleman](Rifleman) unit. This also protects the unit from [Frostbite](Frostbite).
 
-The Trenches tile is harmful to the growth of nearby [City](City), [Town](Town) and [Farm](Farm) tiles.
+The Trenches tile is harmful to the growth of nearby [City](City), [Town](Town), [Farm](Farm) and [Outpost](Outpost) tiles.
 
 Non-mechanical ground units that move onto an unoccupied Trenches tile must stop moving to become entrenched.

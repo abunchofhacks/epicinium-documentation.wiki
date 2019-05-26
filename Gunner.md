@@ -1,6 +1,6 @@
 The Gunner unit is a strong defense-oriented [unit](Unit).
 It is produced at [Barracks](Barracks) tiles
-for a cost of 10.
+for a cost of 15.
 Its [movement speed](map#movement-speed) is only 2,
 making it less effective at rushing enemies.
 Its [vision radius](Map#vision) is 4.
@@ -18,20 +18,10 @@ The Gunner unit moves and attacks [as usual](Unit#move).
 
 The Gunner unit has the [Focus](Unit#focus) ability.
 
-## Trenches
+## Lockdown
 
-In order to improve their survivability, the Gunner unit can dig trenches,
-shaping a [Grass](Grass), [Dirt](Dirt), [Forest](Forest), [Soil](Soil) or [Crops](Crops) tile into a [Trenches](Trenches) tile.
-This also removes any [Frostbite](Frostbite) present on the tile.
+The Gunner unit has the [Lockdown](Unit#lockdown) ability.
 
-Non-mechanical ground units standing on a Trenches tile become entrenched.
-If a unit is [attacked](Damage#targeted) while it is entrenched,
-the Trenches tile provides 3 *miss chances*, absorbing up to three shots.
-Note that being entrenched does not offer any protection
-during [indiscriminate damage steps](Damage#indiscriminate) such as those caused by bombardments or [Gas](Gas).
-If a unit moves out of a Trenches tile, it is no longer entrenched
-and therefore the Trenches tile does not offer any protection
-during an attack of opportunity.
-The unit stops being entrenched when it moves out of the Trenches tile.
+## Capture
 
-Non-mechanical ground units that move onto an unoccupied Trenches tile must stop moving to become entrenched.
+The Gunner unit can [Capture](Unit#capture) enemy tiles.

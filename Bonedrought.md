@@ -4,7 +4,7 @@ Bonedrought occurs
 on [Desert](Desert) tiles
 if at least [60%](Chaos#coverage) of the map is covered by [Chaos](Chaos).
 Bonedrought also occurs
-on [City](City), [Town](Town), [Farm](Farm),
+on [City](City), [Town](Town), [Farm](Farm), [Outpost](Outpost),
 [Barracks](Barracks), [Industry](Industry), [Airfield](Airfield)
 and [Rubble](Rubble) tiles
 if at least 80% of the map is covered by Chaos.

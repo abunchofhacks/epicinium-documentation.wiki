@@ -1,7 +1,7 @@
 The Industry tile provides the easiest method of generating more income,
 at the cost of polluting the environment.
 An Industry tile can be expanded from a [City](City) tile
-at the cost of 3.
+at the cost of 10.
 Its maximum size is 3 and its [vision radius](Map#vision) is 2.
 Each building of an Industry tile has 3 hitpoints.
 When destroyed, an Industry tile becomes a [Rubble](Rubble) tile
@@ -20,7 +20,7 @@ instead they must be manually [upgraded](Tile#upgrade).
 An Industry tile that is [occupied](Tile#occupied) by an enemy unit
 does not generate income and does not gain power.
 
-During the Autumn growth phase, an Industry tile emits 5 [Chaos](Chaos),
+During the Autumn weather phase, an Industry tile emits 5 [Chaos](Chaos),
 significantly more than other populated tiles.
 Additionally, the Industry tile also reduces the [Humidity](Humidity)
 of its own space and surrounding spaces by 1 each [Weather phase](Weather).
@@ -28,7 +28,7 @@ of its own space and surrounding spaces by 1 each [Weather phase](Weather).
 ## Produce
 
 The Industry tile can [produce](Tile#produce) a [Tank](Tank) unit
-at the cost of 15.
+at the cost of 25.
 
 ## Expand
 
@@ -38,4 +38,4 @@ at the cost of 5.
 # Upgrade
 
 The Industry tile can [upgrade](Tile#upgrade) itself
-at the cost of 30.
+at the cost of 50.

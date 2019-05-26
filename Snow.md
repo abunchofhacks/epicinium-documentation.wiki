@@ -11,7 +11,7 @@ even if both its starting space and all of the spaces it moves to
 are affected by Snow.
 
 At [night](Night),
-a [City](City), [Town](Town) or [Farm](Farm) tile
+a [City](City), [Town](Town), [Farm](Farm) or [Outpost](Outpost) tile
 considers all snowed tiles just as nice as [Water](Water),
 thus reducing the positive effect of [Grass](Grass) and [Forest](Forest) tiles
 but also negating the drawback of tiles such as [Dirt](Dirt) and [Rubble](Rubble).

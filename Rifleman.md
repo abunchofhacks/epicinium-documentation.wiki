@@ -1,9 +1,7 @@
 The Rifleman unit is the bread and butter [unit](Unit)
 of infantry-based armies.
-It can be produced at a [City](City) tile
-for a cost of 10
-or at a [Barracks](Barracks) tile
-for a cost of 5.
+It can be produced at a [Barracks](Barracks) tile
+for a cost of 10.
 Its maximum size is 3,
 its [movement speed](map#movement-speed) is only 2,
 making it less effective at rushing enemies.
@@ -23,9 +21,22 @@ The Rifleman unit has the [Focus](Unit#focus) ability.
 
 ## Capture
 
-The Rifleman unit is the only unit that can capture tiles,
-which makes it very useful in non-destructive strategies.
-A Rifleman unit with a single figure can capture any tile regardless of
-the number of powered buildings that tile has.
-The Rifleman unit can capture all player-controlled tiles,
-including [Soil](Soil) and [Crops](Crops) tiles.
+The Rifleman unit can [Capture](Unit#capture) enemy tiles.
+
+## Trenches
+
+In order to improve their survivability, the Rifleman unit can dig trenches,
+shaping a [Grass](Grass), [Dirt](Dirt), [Forest](Forest), [Soil](Soil) or [Crops](Crops) tile into a [Trenches](Trenches) tile.
+This also removes any [Frostbite](Frostbite) present on the tile.
+
+Non-mechanical ground units standing on a Trenches tile become entrenched.
+If a unit is [attacked](Damage#targeted) while it is entrenched,
+the Trenches tile provides 3 *miss chances*, absorbing up to three shots.
+Note that being entrenched does not offer any protection
+during [indiscriminate damage steps](Damage#indiscriminate) such as those caused by bombardments or [Gas](Gas).
+If a unit moves out of a Trenches tile, it is no longer entrenched
+and therefore the Trenches tile does not offer any protection
+during an attack of opportunity.
+The unit stops being entrenched when it moves out of the Trenches tile.
+
+Non-mechanical ground units that move onto an unoccupied Trenches tile must stop moving to become entrenched.

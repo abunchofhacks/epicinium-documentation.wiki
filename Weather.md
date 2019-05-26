@@ -3,8 +3,11 @@ This [phase](Time) takes place right after a season change.
 ### Aridification
 
 For every [20%](Chaos#coverage) of the map that is covered by [Chaos](Chaos),
-a random selection of 8% of the map
-suffers from Aridification.
+a random selection of 3% of the map
+suffers from Aridification,
+prefering [Grass](Grass), [Dirt](Dirt), [Desert](Desert),
+[Rubble](Rubble), [Soil](Soil) and [Crops](Crops)
+and avoiding other tiles if possible.
 For each of those spaces,
 and for all surrounding spaces,
 the [Humidity](Humidity)
@@ -56,7 +59,7 @@ and avoiding other tiles if possible.
 [Bonedrought](Bonedrought) occurs on [Desert](Desert) tiles
 if at least 60% of the map is covered by Chaos.
 Bonedrought also occurs
-on [City](City), [Town](Town), [Farm](Farm),
+on [City](City), [Town](Town), [Farm](Farm), [Outpost](Outpost),
 [Barracks](Barracks), [Industry](Industry), [Airfield](Airfield)
 and [Rubble](Rubble) tiles
 if at least 80% of the map is covered by Chaos.
@@ -82,6 +85,6 @@ In Spring,
 Grass tiles in spaces
 with humidity
 and without snow
-have a 50% chance
+have a 25% chance
 to transform into Forest tiles with one tree;
-Forest tiles in such spaces have a 50% chance to gain a tree.
+Forest tiles in such spaces have a 25% chance to gain a tree.

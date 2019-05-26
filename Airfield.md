@@ -13,10 +13,10 @@ must be greater than its current power.
 An Airfield tile that is [occupied](Tile#occupied) by an enemy unit
 does not gain power.
 
-During the Autumn growth phase, an Airfield tile emits 1 [Chaos](Chaos).
+During the Autumn weather phase, an Airfield tile emits 1 [Chaos](Chaos).
 
 ## Produce
 
 The Airfield tile can [produce](Tile#produce) a [Zeppelin](Zeppelin) unit
-at the cost of 20.
+at the cost of 25.
 

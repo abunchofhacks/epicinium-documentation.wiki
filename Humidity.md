@@ -16,15 +16,20 @@ Crops tiles in spaces without humidity
 become Soil.
 Dirt and Soil tiles in spaces without humidity
 become [Desert](Desert)
-if at least 20 percent of the map is covered with [Chaos](Chaos).
+if at least 20% of the map is covered with [Chaos](Chaos).
 Desert tiles without humidity
 suffer from [Bonedrought](Bonedrought)
-if at least 40 percent of the map is covered with Chaos.
+if at least 40% of the map is covered with Chaos.
 
-For every 20 percent of the map that is covered with Chaos,
-8 percent of the map
-suffers from [aridification](Weather#aridification),
-which causes the humidity to drop.
+For every 20% of the map that is covered with Chaos,
+a random selection of 3% of the map
+suffers from [Aridification](Weather#aridification),
+prefering [Grass](Grass), [Dirt](Dirt), [Desert](Desert),
+[Rubble](Rubble), [Soil](Soil) and [Crops](Crops)
+and avoiding other tiles if possible.
+This causes each of those spaces
+and all surrounding spaces
+to lose humidity.
 
 In Autumn,
 [Industry](Industry) tiles cause surrounding spaces to lose humidity.

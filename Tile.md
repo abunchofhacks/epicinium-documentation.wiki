@@ -25,6 +25,7 @@ There are six types of populated tiles:
 [City](City),
 [Town](Town),
 [Farm](Farm),
+[Outpost](Outpost),
 [Barracks](Barracks),
 [Industry](Industry),
 and [Airfield](Airfield).
@@ -60,6 +61,7 @@ it may be subject to an [attack of opportunity](Unit#attack-of-opportunity).
 
 Some populated tiles can expand, transforming adjacent tiles into new populated tiles.
 Only [Grass](Grass), [Dirt](Dirt), [Forest](Forest), [Soil](Soil) and [Crops](Crops) tiles can be expanded upon.
+Expanding lowers the power of the tile by one.
 
 The tile must have at least one power
 and the target tile cannot be occupied by a ground unit.
@@ -72,10 +74,8 @@ When a tile is built this way, any [Frostbite](Frostbite) or [Firestorm](Firesto
 ## Upgrade
 
 Some populated tiles can upgrade to become other populated tiles.
-The resulting tile will have one unpowered building,
-regardless of the tile's current size or power.
-Other tiles can upgrade themselves to increase their size;
-this depletes all of the tile's current power.
+Other tiles can upgrade themselves to increase their size.
+Upgrading lowers the power of the tile by one.
 
 The tile must have at least one power and cannot be occupied by a ground unit.
 The owner must also have sufficient funds to perform the upgrade.
