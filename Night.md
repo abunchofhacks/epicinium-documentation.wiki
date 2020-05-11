@@ -21,13 +21,13 @@ After all City, Town, Farm and Outpost tiles are done growing,
 [Barracks](Barracks) and [Industry](Industry) tiles can grow.
 For each such tile
 every City tile owned by the same player
-provides one point of niceness.
+provides one point of niceness per powered building.
 
 After all Barracks and Industry tiles are down growing,
 [Airfield](Airfield) tiles can grow.
 For each such tile
 every Industry tile owned by the same player
-provides one point of niceness.
+provides one point of niceness per powered building.
 
 Then,
 every City, Town and Industry tile
