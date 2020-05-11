@@ -77,9 +77,9 @@ Some populated tiles can upgrade to become other populated tiles.
 Other tiles can upgrade themselves to increase their size.
 Upgrading lowers the power of the tile by one.
 
-The tile must have at least one power and cannot be occupied by a ground unit.
+The tile must have at least one power.
 The owner must also have sufficient funds to perform the upgrade.
-If the upgrade fails for any of these three reasons,
+If the upgrade fails for either reason,
 the tile will try again in subsequent turns.
 
 When the tile is upgraded this way, any [Frostbite](Frostbite) or [Firestorm](Firestorm) present on that tile is removed.

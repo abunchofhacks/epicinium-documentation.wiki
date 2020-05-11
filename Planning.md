@@ -21,3 +21,9 @@ Units can be given
 and [Stop](Unit#stop) orders.
 
 These orders are executed in the [Action phase](Action).
+
+## Empty orders
+
+A player can also insert an empty order between two other orders,
+causing execution to skip them and continue with the next player.
+This can be useful to artificially delay the execution of a combat ability.
