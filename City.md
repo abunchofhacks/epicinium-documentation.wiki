@@ -11,9 +11,10 @@ When destroyed, a City tile becomes a [Rubble](Rubble) tile.
 City tiles generate income at [night](Night).
 A City tile will only gain power at night
 if its [surroundings](Map) are sufficiently natural;
-the number of [Grass](Grass) and [Forest](Forest) tiles
+the number of [Grass](Grass) tiles
 that are not covered by [Snow](Snow),
-plus half the number of Water tiles, [Crops](Crops) tiles and snowed tiles,
+plus the number of [Forest](Forest) tiles,
+plus half the number of [Water](Water) and [Crops](Crops) tiles (rounded down),
 must be greater than its current power.
 A tile that is [occupied](Tile#occupied) by an enemy unit
 does not generate income and does not gain power.

@@ -6,7 +6,7 @@ affects the changes in weather on that space
 during the [Weather phase](Weather).
 
 Spaces with at least 1 Humidity
-and without [snow](Snow)
+and without [Snow](Snow)
 support the growth of [Crops](Crops) from [Soil](Soil)
 and of [Forests](Forest) from [Grass](Grass).
 
