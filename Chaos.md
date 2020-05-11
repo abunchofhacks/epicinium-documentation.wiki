@@ -28,16 +28,12 @@ which is roughly 3%.
 [Firestorm](Firestorm)
 affects a random selection of `10N` spaces,
 which is roughly 8%.
-[Death](Death)
-is placed on `N` randomly selected [populated](Tile) tiles,
-which is roughly 1%.
 
 Since two-player maps have 260 spaces,
 the effects of global warming worsen
 for every 50 Chaos counters present on the map,
 Aridification affects 8 spaces,
-Firestorm affects 20 spaces,
-and Death is placed on 2 new tiles per season.
+and Firestorm affects 20 spaces.
 
 # News
 

@@ -1,9 +1,6 @@
 In this [phase](Time),
 units and tiles in [spaces](Map) with negative effects take damage.
 
-If the space is affected by the [Death](Death) effect,
-every [unit](Unit) in that space dies
-and the [tile](Tile) in that space is destroyed if it is destructible.
 If the space is affected by [Firestorm](Firestorm),
 the Firestorm deals 3 shots of 2 damage each
 to the tile and any ground and air units in that space

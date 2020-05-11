@@ -14,8 +14,7 @@ and can also be affected by
 [Snow](Snow),
 [Frostbite](Frostbite),
 [Firestorm](Firestorm),
-[Bonedrought](Bonedrought)
-and [Death](Death).
+and [Bonedrought](Bonedrought).
 Every space can also contain a [Chaos] counter.
 
 ### Vision

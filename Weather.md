@@ -63,10 +63,6 @@ on [City](City), [Town](Town), [Farm](Farm), [Outpost](Outpost),
 [Barracks](Barracks), [Industry](Industry), [Airfield](Airfield)
 and [Rubble](Rubble) tiles
 if at least 80% of the map is covered by Chaos.
-Once 100% of the map is covered by Chaos,
-[Death](Death) is placed at random on a number of populated tiles
-equal to 1% of the map.
-Death stays on those spaces until the end of the game.
 
 ### Tile transformations
 
