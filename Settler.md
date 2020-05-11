@@ -1,6 +1,6 @@
-The Settler unit is a civilian [unit](Unit) that can create new [City](City), [Town](Town), [Farm](Farm) and [Outpost](Outpost) tiles.
+The Settler unit is a civilian [unit](Unit) that can create new [Town](Town), [Farm](Farm) and [Outpost](Outpost) tiles.
 It is produced at a City, Town, Farm or Outpost tile
-for the cost of 5.
+for the cost of 1.
 It has a [movement speed](map#movement-speed) of 3
 and a [vision radius](Map#vision) of only 2.
 The settler has only 1 hitpoint and cannot attack.
@@ -27,6 +27,3 @@ the Settler unit can settle a Farm.
 
 For a cost of 10,
 the Settler unit can settle a Town.
-
-For a cost of 20,
-the Settler unit can settle a City.

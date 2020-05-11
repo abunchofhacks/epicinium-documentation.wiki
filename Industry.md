@@ -1,7 +1,7 @@
 The Industry tile provides the easiest method of generating more income,
 at the cost of polluting the environment.
 An Industry tile can be expanded from a [City](City) tile
-at the cost of 10.
+at the cost of 5.
 Its maximum size is 3 and its [vision radius](Map#vision) is 2.
 Each building of an Industry tile has 3 hitpoints.
 When destroyed, an Industry tile becomes a [Rubble](Rubble) tile

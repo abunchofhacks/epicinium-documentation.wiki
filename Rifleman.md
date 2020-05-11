@@ -1,7 +1,7 @@
 The Rifleman unit is the bread and butter [unit](Unit)
 of infantry-based armies.
 It can be produced at a [Barracks](Barracks) tile
-for a cost of 10.
+for a cost of 5.
 Its maximum size is 3,
 its [movement speed](map#movement-speed) is only 2,
 making it less effective at rushing enemies.

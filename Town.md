@@ -24,7 +24,7 @@ During the Autumn weather phase, a Town tile emits 1 [Chaos](Chaos).
 ## Produce
 
 The Town tile can [produce](Tile#produce) a [Settler](Settler) unit
-at the cost of 5.
+at the cost of 1.
 The produced Settler unit will always have 1 figure,
 regardless of the current power of the Town tile.
 

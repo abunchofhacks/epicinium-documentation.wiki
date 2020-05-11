@@ -24,14 +24,6 @@ The Outpost tile can [produce](Tile#produce) a [Militia](Militia) unit
 at the cost of 5.
 
 The Outpost tile can produce a [Settler](Settler) unit
-at the cost of 5.
+at the cost of 1.
 The produced Settler unit will always have 1 figure,
 regardless of the current power of the Outpost tile.
-
-## Upgrade
-
-The Outpost tile can [upgrade](Tile#upgrade) to a [Town](Town) tile
-at the cost of 10.
-
-The Outpost tile can upgrade to a [Farm](Farm) tile
-at the cost of 5.

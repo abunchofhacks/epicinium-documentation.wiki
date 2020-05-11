@@ -22,7 +22,7 @@ During the Autumn weather phase, a Barracks tile emits 1 [Chaos](Chaos).
 ## Produce
 
 The Barracks tile can [produce](Tile#produce) a [Rifleman](Rifleman) unit
-at the cost of 10.
+at the cost of 5.
 
 The Barracks tile can produce a [Gunner](Gunner) unit
 at the cost of 15.
