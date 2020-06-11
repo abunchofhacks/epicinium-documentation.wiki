@@ -19,15 +19,15 @@ Other units will attack the Tank unit as normal.
 
 After a Tank unit has moved, it deals trample damage to the tile
 it has moved to.
-Each tank fires 1 shot dealing 1 damage.
+Each tank deals 1 damage.
 This damage is dealt in an [indiscriminate damage step](Damage#indiscriminate)
 involving only the tile.
 
 ## Shell
 
 Shell is a damage ability with a range of 1.
-Each tank fires 1 shot dealing 3 damage.
+Each tank fires a shot dealing 3 damage.
 This damage is dealt in an [indiscriminate damage step](Damage#indiscriminate),
 which means it can also hit friendly units or buildings.
-After the first volley, each tank fires 1 more shot dealing 3 damage
+After the first volley, each tank fires one more shot dealing 3 damage
 in a second indiscriminate damage step.

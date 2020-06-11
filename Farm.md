@@ -14,7 +14,8 @@ plus the number of [Forest](Forest) tiles,
 plus half the number of [Water](Water) and [Crops](Crops) tiles (rounded down),
 must be greater than its current power.
 A Farm tile that is [occupied](Tile#occupied) by an enemy unit
-does not gain power.
+does not gain power,
+but the surrounding Crops tiles can still generate income at night.
 
 During the Autumn weather phase, a Farm tile emits 1 [Chaos](Chaos).
 

@@ -15,7 +15,7 @@ and can also be affected by
 [Frostbite](Frostbite),
 [Firestorm](Firestorm),
 and [Bonedrought](Bonedrought).
-Every space can also contain a [Chaos] counter.
+Every space can also contain a [Chaos](Chaos) counter.
 
 ### Vision
 
