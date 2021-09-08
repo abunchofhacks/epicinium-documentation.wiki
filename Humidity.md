@@ -24,7 +24,7 @@ if at least 40% of the map is covered with Chaos.
 For every 20% of the map that is covered with Chaos,
 a random selection of 3% of the map
 suffers from [Aridification](Weather#aridification),
-prefering [Grass](Grass), [Dirt](Dirt), [Desert](Desert),
+preferring [Grass](Grass), [Dirt](Dirt), [Desert](Desert),
 [Rubble](Rubble), [Soil](Soil) and [Crops](Crops)
 and avoiding other tiles if possible.
 This causes each of those spaces

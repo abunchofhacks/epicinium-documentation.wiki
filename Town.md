@@ -31,7 +31,7 @@ regardless of the current power of the Town tile.
 ## Upgrade
 
 The Town tile can [upgrade](Tile#upgrade) itself
-at the cost of 10.
+at the cost of 4.
 
 The Town tile can upgrade to a [City](City) tile
 at the cost of 40.

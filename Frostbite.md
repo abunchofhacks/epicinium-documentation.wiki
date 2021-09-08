@@ -6,6 +6,5 @@ on all [Grass](Grass), [Dirt](Dirt), [Desert](Desert),
 if at least [20%](Chaos#coverage) of the map is covered by [Chaos](Chaos).
 
 In the [Decay phase](Decay),
-Frostbite deals 2 shots of 1 damage
-to ground units
-in an [indiscriminate damage step](Damage#indiscriminate).
+ground units that remain in Frostbite become **Chilled**.
+Chilled units cannot attack or use abilities until they move at least one tile. This effect wears off at the next Decay phase.
